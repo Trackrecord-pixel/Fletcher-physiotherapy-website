@@ -54,6 +54,11 @@ const ROYAL_REHAB = {
   note: "Inpatient and outpatient rehabilitation hospital.",
 };
 
+const RYDE_HOSP = {
+  name: "Ryde Hospital (Denistone Road, Eastwood)",
+  note: "Public hospital in the Northern Sydney Local Health District, currently being redeveloped.",
+};
+
 export const sydneySuburbs: SydneySuburb[] = [
   {
     slug: "physiotherapy-sydney-olympic-park",
@@ -480,6 +485,222 @@ export const sydneySuburbs: SydneySuburb[] = [
       {
         q: "How is physiotherapy paid for?",
         a: "Options include Support at Home, NDIS, DVA, Medicare-subsidised sessions under a GP Chronic Condition Management Plan (GPCCMP), or private payment. We'll explain what applies to you.",
+      },
+    ],
+  },
+  {
+    slug: "physiotherapy-ryde",
+    name: "Ryde, West Ryde & Meadowbank",
+    postcode: "2112 · 2114",
+    council: "City of Ryde",
+    covers: ["Ryde", "West Ryde", "Meadowbank"],
+    metaDescription:
+      "Home visit physio in Ryde, West Ryde and Meadowbank. Mobile physio for older adults, falls prevention and rehab after Ryde Hospital, NDIS and Support at Home.",
+    intro:
+      "Home visit physiotherapy in Ryde, West Ryde and Meadowbank — physio at home for older adults, families and anyone recovering after hospital or surgery.",
+    local: [
+      "Ryde is a large suburb in the City of Ryde, between the Parramatta and Lane Cove rivers, with Top Ryde City on Blaxland Road as its main shopping centre.",
+      "West Ryde is centred on its station and local shops, and Meadowbank sits on the Parramatta River with a ferry wharf and the TAFE NSW Meadowbank campus.",
+    ],
+    homeVisitNotes: [
+      "Seeing you at home means we can practise what you actually do each day: getting in and out of chairs and the car, managing steps and hilly streets, and walking to the shops or the station.",
+      "If you're coming home from Ryde Hospital or Royal Rehab, home visits are a practical way to keep your rehab going without travelling back for appointments.",
+    ],
+    hospitals: [RYDE_HOSP, ROYAL_REHAB],
+    nearby: ["Gladesville", "Putney", "Eastwood", "Denistone", "North Ryde"],
+    faqs: [
+      {
+        q: "Can you continue my rehab after Ryde Hospital?",
+        a: "Yes. With your consent we can liaise with your discharge team or GP and continue your rehab at home. Bring any discharge paperwork or exercise sheets to the first visit.",
+      },
+      {
+        q: "Do you visit apartments and retirement villages in Ryde?",
+        a: "Yes. We visit private homes, apartments, retirement villages and residential aged care. Let us know about parking or building access when you book.",
+      },
+    ],
+  },
+  {
+    slug: "physiotherapy-gladesville",
+    name: "Gladesville, Hunters Hill & Putney",
+    postcode: "2111 · 2110 · 2112",
+    council: "City of Ryde · Hunters Hill Council",
+    covers: ["Gladesville", "Hunters Hill", "Putney"],
+    metaDescription:
+      "Home visit physio in Gladesville, Hunters Hill and Putney. Mobile physio for older adults, balance and falls prevention, rehab, NDIS and Support at Home.",
+    intro:
+      "Home visit physiotherapy in Gladesville, Hunters Hill and Putney — physio at home for older adults and anyone recovering after hospital or surgery.",
+    local: [
+      "Gladesville is centred on Victoria Road near the Gladesville Bridge. Next door, Hunters Hill is a peninsula suburb known for its heritage sandstone homes and leafy streets.",
+      "Putney is a quiet riverside suburb on the Parramatta River, linked to Mortlake by the Putney–Mortlake vehicle punt.",
+    ],
+    homeVisitNotes: [
+      "Older homes here often mean steep driveways, garden steps and split levels. We assess your home as it is and work on the movements you need to get around it safely.",
+      "Once you're ready, the riverside parks and foreshore paths make good goals for walking practice.",
+    ],
+    hospitals: [RYDE_HOSP, ROYAL_REHAB],
+    nearby: ["Ryde", "Henley", "Huntleys Point", "Boronia Park", "Tennyson Point"],
+    faqs: [
+      {
+        q: "Can you help with balance and falls prevention at home?",
+        a: "Yes. We look at your strength, balance and walking, and at the home itself — stairs, rugs, lighting and the bathroom — then build a program around your day.",
+      },
+      {
+        q: "How is physiotherapy paid for?",
+        a: "Options include Support at Home, NDIS, DVA, Medicare-subsidised sessions under a GP Chronic Condition Management Plan (GPCCMP), or private payment. We'll explain what applies to you.",
+      },
+    ],
+  },
+  {
+    slug: "physiotherapy-eastwood",
+    name: "Eastwood, Epping & Carlingford",
+    postcode: "2122 · 2121 · 2118",
+    council: "City of Ryde · City of Parramatta",
+    covers: ["Eastwood", "Epping", "Carlingford"],
+    metaDescription:
+      "Home visit physio in Eastwood, Epping and Carlingford, near Ryde Hospital. Mobile physio for older adults, rehab after surgery, NDIS and Support at Home.",
+    intro:
+      "Home visit physiotherapy in Eastwood, Epping and Carlingford — physio at home for older adults, families and anyone recovering after surgery.",
+    local: [
+      "Eastwood is a busy shopping centre around Eastwood station with a large Korean and Chinese community, and Ryde Hospital is close by on Denistone Road.",
+      "Epping is a major rail and Sydney Metro interchange, and Carlingford is at the end of the Parramatta Light Rail line, which links it to Parramatta and Westmead.",
+    ],
+    homeVisitNotes: [
+      "Home visits suit people who find it hard to get to appointments, or who'd rather work on walking, stairs and daily tasks in their own home.",
+      "We can include family members or carers in sessions with your consent, so everyone knows how to help with your exercises between visits.",
+    ],
+    hospitals: [RYDE_HOSP, WESTMEAD],
+    nearby: ["Denistone", "Marsfield", "North Epping", "Beecroft", "Telopea"],
+    faqs: [
+      {
+        q: "Can family members join the session?",
+        a: "Yes. With your consent, family members or carers are welcome to join so they can help with exercises and day-to-day safety between visits.",
+      },
+      {
+        q: "Can you see me before and after a joint replacement?",
+        a: "Yes. We can see you at home before surgery to plan ahead, and afterwards to work on walking, stairs and daily tasks, keeping your surgeon and GP informed with your consent.",
+      },
+    ],
+  },
+  {
+    slug: "physiotherapy-ermington",
+    name: "Ermington, Melrose Park, Rydalmere & Dundas",
+    postcode: "2115 · 2114 · 2116 · 2117",
+    council: "City of Parramatta",
+    covers: ["Ermington", "Melrose Park", "Rydalmere", "Dundas"],
+    metaDescription:
+      "Home visit physio in Ermington, Melrose Park, Rydalmere and Dundas. Mobile physio for older adults, rehab, NDIS and Support at Home, near our Parramatta clinic.",
+    intro:
+      "Home visit physiotherapy in Ermington, Melrose Park, Rydalmere and Dundas — or see us at our Parramatta clinic on Wednesdays.",
+    local: [
+      "Ermington and Melrose Park sit on the northern side of the Parramatta River, with a mix of established family homes and newer apartments.",
+      "Rydalmere and Dundas are on the Parramatta Light Rail, which opened in December 2024 and links them with Parramatta, Westmead and Carlingford.",
+    ],
+    homeVisitNotes: [
+      "At home we can work on the things that matter in your day: chairs and beds, steps, the bathroom, and walking to the shops or the light rail stop.",
+      "If you'd rather come to us, Fletcher Physiotherapy Parramatta is at 144 Marsden Street on Wednesdays, with bulk billing for eligible GP care plan (GPCCMP) patients.",
+    ],
+    hospitals: [WESTMEAD, RYDE_HOSP],
+    nearby: ["Ryde", "West Ryde", "Telopea", "Oatlands", "Camellia"],
+    faqs: [
+      {
+        q: "Is there a clinic near Ermington and Rydalmere?",
+        a: "Yes. Fletcher Physiotherapy Parramatta, inside Parramatta Medical and Dental Centre at 144 Marsden Street, is open Wednesdays. Book on 02 8320 9300.",
+      },
+      {
+        q: "Do you work with NDIS participants?",
+        a: "Yes. We see agency-, plan- and self-managed NDIS participants at home, and can work with your support coordinator and other providers with your consent.",
+      },
+    ],
+  },
+  {
+    slug: "physiotherapy-granville",
+    name: "Granville, Harris Park & Rosehill",
+    postcode: "2142 · 2150",
+    council: "Cumberland City Council · City of Parramatta",
+    covers: ["Granville", "Harris Park", "Rosehill"],
+    metaDescription:
+      "Physio in Granville, Harris Park and Rosehill: home visits, or our Parramatta clinic on Wednesdays with bulk billing for eligible GP care plan patients.",
+    intro:
+      "Home visit physiotherapy in Granville, Harris Park and Rosehill — or see us at our Parramatta clinic, a short trip away, on Wednesdays.",
+    local: [
+      "Granville is a large, diverse suburb around Granville station, just south of the Parramatta CBD.",
+      "Harris Park is known for the Indian restaurants and grocers along Wigram Street and for heritage sites such as Experiment Farm Cottage, and Rosehill is home to Rosehill Gardens Racecourse and a Parramatta Light Rail stop.",
+    ],
+    homeVisitNotes: [
+      "Home visits suit people who find travel difficult, are recovering after hospital, or want to practise walking, stairs and daily tasks where they actually do them.",
+      "If you can get to Parramatta, Fletcher Physiotherapy Parramatta is at 144 Marsden Street on Wednesdays, with bulk billing for eligible GP care plan (GPCCMP) patients.",
+    ],
+    hospitals: [WESTMEAD, AUBURN],
+    nearby: ["Parramatta", "Merrylands", "Clyde", "Westmead", "Auburn"],
+    faqs: [
+      {
+        q: "Is there a clinic near Granville?",
+        a: "Yes. Fletcher Physiotherapy Parramatta, inside Parramatta Medical and Dental Centre at 144 Marsden Street, is open Wednesdays. Book on 02 8320 9300.",
+      },
+      {
+        q: "Is physiotherapy bulk billed?",
+        a: "At our Parramatta clinic, appointments are bulk billed for eligible patients with a GP Chronic Condition Management Plan (GPCCMP). Home visits are funded differently — we'll explain your options when you call.",
+      },
+    ],
+  },
+  {
+    slug: "physiotherapy-ashfield",
+    name: "Ashfield",
+    postcode: "2131",
+    council: "Inner West Council",
+    metaDescription:
+      "Home visit physio in Ashfield. Mobile physio for older adults, falls prevention, rehab after surgery or hospital, NDIS and Support at Home funding.",
+    intro:
+      "Home visit physiotherapy in Ashfield — physio at home for older adults, families and anyone recovering after hospital or surgery.",
+    local: [
+      "Ashfield is an Inner West suburb centred on Liverpool Road and Ashfield station, with Ashfield Mall and a well-known strip of Chinese restaurants and grocers.",
+      "Homes range from Federation-era houses to walk-up apartment blocks, and Ashfield Park is a short walk from the town centre.",
+    ],
+    homeVisitNotes: [
+      "Walk-up apartments without lifts and older homes with front steps are common here. We work on stairs, balance and walking so you can keep getting in and out of home with confidence.",
+      "For people coming home from Concord or Canterbury Hospital, home visits are an easy way to keep rehab going without travelling back for appointments.",
+    ],
+    hospitals: [CRGH, CANTERBURY],
+    nearby: ["Croydon", "Summer Hill", "Haberfield", "Burwood", "Dulwich Hill"],
+    faqs: [
+      {
+        q: "I live in a walk-up apartment. Can you help me with the stairs?",
+        a: "Yes. We assess how you manage the stairs now, then work on strength, balance and technique, and can suggest rails or other aids if they would help.",
+      },
+      {
+        q: "Can you continue my rehab after Concord Hospital?",
+        a: "Yes. With your consent we can liaise with your discharge team or GP and continue your rehab at home.",
+      },
+    ],
+  },
+  {
+    slug: "physiotherapy-strathfield-south",
+    name: "Strathfield South & Regents Park",
+    postcode: "2136 · 2143",
+    council: "Strathfield Council · Cumberland City Council",
+    covers: ["Strathfield South", "Regents Park"],
+    metaDescription:
+      "Physio in Strathfield South and Regents Park: home visits, or our Yagoona clinic on Tuesdays with bulk billing for eligible GP care plan patients.",
+    intro:
+      "Home visit physiotherapy in Strathfield South and Regents Park — or see us at our Yagoona clinic on Tuesdays.",
+    local: [
+      "Strathfield South is a quiet, mostly residential suburb in the Strathfield local government area, south of Strathfield and Homebush.",
+      "Regents Park is a residential suburb around Regents Park station, next to Birrong and Sefton, and mostly within Cumberland City Council.",
+    ],
+    homeVisitNotes: [
+      "At home we can focus on what you need day to day: getting up from chairs and bed, steps, the bathroom, and walking to the shops or the station.",
+      "If you'd rather come to us, Fletcher Physiotherapy Yagoona is at 457 Hume Highway on Tuesdays, with bulk billing for eligible GP care plan (GPCCMP) patients.",
+    ],
+    hospitals: [BANKSTOWN_HOSP, CRGH],
+    nearby: ["Strathfield", "Greenacre", "Birrong", "Sefton", "Lidcombe"],
+    faqs: [
+      {
+        q: "Is there a clinic near Regents Park?",
+        a: "Yes. Fletcher Physiotherapy Yagoona, inside Yagoona Family HealthCare at 457 Hume Highway, is open Tuesdays. Book on 02 8766 2477.",
+      },
+      {
+        q: "Can you continue my rehab after Bankstown-Lidcombe Hospital?",
+        a: "Yes. With your consent we can liaise with your GP or discharge team and continue your rehab at home or in clinic.",
       },
     ],
   },

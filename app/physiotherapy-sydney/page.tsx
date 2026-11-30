@@ -40,6 +40,9 @@ const serviceAreaSuburbs = [
   "Yagoona", "Bankstown", "Bass Hill", "Birrong", "Regents Park", "Cabramatta",
   "Breakfast Point", "Cabarita", "Mortlake", "Concord West", "North Strathfield",
   "Berala", "Croydon", "Five Dock", "Drummoyne",
+  "Ryde", "West Ryde", "Meadowbank", "Gladesville", "Hunters Hill", "Putney",
+  "Eastwood", "Epping", "Carlingford", "Ermington", "Melrose Park", "Rydalmere", "Dundas",
+  "Harris Park", "Rosehill", "Ashfield", "Strathfield South", "Blacktown",
 ];
 
 const services: { icon: IconName; label: string }[] = [
@@ -54,7 +57,7 @@ const services: { icon: IconName; label: string }[] = [
 ];
 
 const faqs = [
-  { q: "Do you have clinics in Sydney?", a: "Yes. As well as home visits, we consult inside Yagoona Family HealthCare (457 Hume Highway, Yagoona) and Parramatta Medical and Dental Centre (144 Marsden Street, Parramatta). Book by calling the clinic's reception." },
+  { q: "Do you have clinics in Sydney?", a: "Yes. As well as home visits, we consult inside Yagoona Family HealthCare (457 Hume Highway, Yagoona), Parramatta Medical and Dental Centre (144 Marsden Street, Parramatta) and Lourdes Medical and Dental Centre (81-83 Richmond Road, Blacktown). Book by calling the clinic's reception." },
   { q: "Which Sydney suburbs do you visit?", a: "We visit homes, retirement communities and residential aged care around Sydney Olympic Park, the Inner West and surrounding suburbs — including Homebush, Homebush West, Lidcombe, Auburn, Strathfield, Concord, Rhodes, Wentworth Point and Newington. If you are unsure whether we visit your suburb, contact our team and we can confirm availability." },
   { q: "Is there a free phone consultation?", a: "Yes. New Sydney clients can speak with our team for a free, no-obligation phone consultation to discuss service suitability, funding options and availability, until 31 December 2026. The phone consultation is not a substitute for a full physiotherapy assessment or treatment session, and appointments remain subject to availability." },
   { q: "What funding do you work with?", a: "We work with NDIS participants (agency, plan and self-managed), Support at Home clients (the program that replaced Home Care Packages on 1 November 2025), Medicare GPCCMP, DVA and WorkCover patients, privately funded clients, and people needing rehabilitation after hospital discharge." },
