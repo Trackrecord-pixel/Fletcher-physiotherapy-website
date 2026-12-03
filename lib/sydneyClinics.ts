@@ -27,7 +27,8 @@ export type SydneyClinic = {
   seoTitle?: string;         // <title> override
   bulkBilling?: boolean;     // bulk billing for eligible GPCCMP appointments (confirmed: all clinics)
   poster?: { src: string; alt: string }; // square promo image shown near the top of the page
-  geo?: { lat: number; lng: number };       // map pin for Google (schema)
+  geo?: { lat: number; lng: number };
+  bookingUrl?: string;        // online booking (e.g. HotDoc practitioner page) — shown as "Book online"       // map pin for Google (schema)
 };
 
 export const sydneyClinics: SydneyClinic[] = [
@@ -76,6 +77,7 @@ export const sydneyClinics: SydneyClinic[] = [
     postcode: "2150",
     geo: { lat: -33.8145, lng: 151.0016 },
     phone: "02 8320 9300",
+    bookingUrl: "https://www.hotdoc.com.au/medical-centres/parramatta-NSW-2150/parramatta-medical-and-dental-centre/doctors/daniel-lee-3",
     days: "Wednesdays, 9:00am – 4:30pm",
     hours: [{ dayOfWeek: "Wednesday", opens: "09:00", closes: "16:30" }],
     startDate: "18 November 2026",
