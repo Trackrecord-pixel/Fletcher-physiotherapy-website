@@ -85,7 +85,7 @@ export const sydneyClinics: SydneyClinic[] = [
     metaDescription:
       "Physio in Parramatta at Parramatta Medical and Dental Centre, 144 Marsden St. Pain, injuries and rehab. Bulk billing for eligible GPCCMP patients. DVA and NDIS.",
     intro:
-      "Physiotherapy inside Parramatta Medical and Dental Centre on Marsden Street — for pain, injuries, rehabilitation, balance and falls prevention. Book through the clinic's reception.",
+      "Physiotherapy inside Parramatta Medical and Dental Centre on Marsden Street — for pain, injuries, rehabilitation, balance and falls prevention. Book online through HotDoc or call the clinic's reception.",
     about: [
       "Fletcher Physiotherapy Parramatta consults inside Parramatta Medical and Dental Centre at 144 Marsden Street, in the Parramatta CBD. Working within a GP practice makes referrals simple and keeps your GP up to date — including for patients on a GP Chronic Condition Management Plan (GPCCMP).",
       "Our physiotherapy is led by an APA Titled Pain Physiotherapist with a Master of Science in Medicine (Pain Management). We help with persistent pain, back and neck pain, desk-related neck and shoulder pain, arthritis, injuries, and strength and balance — with practical goals that fit your work and home life.",
