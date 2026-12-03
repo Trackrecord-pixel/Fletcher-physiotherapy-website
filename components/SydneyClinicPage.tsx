@@ -29,6 +29,7 @@ export default function SydneyClinicPage({ c }: { c: SydneyClinic }) {
   const fullAddress = `${c.streetAddress}, ${c.suburb} NSW ${c.postcode}`;
   const mapQuery = encodeURIComponent(`${c.hostCentre}, ${fullAddress}`);
   const tel = telHref(c.phone);
+  const book = c.bookingUrl;
   const directions = `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(`${c.hostCentre}, ${fullAddress}`)}`;
   const photos = c.photos ?? [];
   const daysText = c.days ? `on ${c.days}` : "on set days each week";
@@ -36,7 +37,9 @@ export default function SydneyClinicPage({ c }: { c: SydneyClinic }) {
   const faqs = [
     {
       q: `How do I book physio in ${c.suburb}?`,
-      a: `Call ${c.hostCentre} reception on ${c.phone}. Reception books physiotherapy appointments for ${c.brandName}.`,
+      a: book
+        ? `Book online through HotDoc, or call ${c.hostCentre} reception on ${c.phone}. Reception also books physiotherapy appointments for ${c.brandName}.`
+        : `Call ${c.hostCentre} reception on ${c.phone}. Reception books physiotherapy appointments for ${c.brandName}.`,
     },
     {
       q: `Where is ${c.brandName}?`,
@@ -84,6 +87,16 @@ export default function SydneyClinicPage({ c }: { c: SydneyClinic }) {
     </a>
   );
 
+  // Online booking (HotDoc) when the clinic has it; otherwise the phone button.
+  const BookButton = ({ className = "btn-primary" }: { className?: string }) =>
+    book ? (
+      <a href={book} target="_blank" rel="noopener noreferrer" className={className}>
+        <Icon name="calendar" className="h-5 w-5" /> Book online
+      </a>
+    ) : (
+      <CallButton className={className} />
+    );
+
   return (
     <>
       <PageHero
@@ -102,7 +115,13 @@ export default function SydneyClinicPage({ c }: { c: SydneyClinic }) {
 
       {/* Quick contact — first thing visitors from Google see */}
       <section className="border-b border-navy-100 bg-white">
-        <div className="container-px grid gap-4 py-6 sm:grid-cols-3">
+        <div className={`container-px grid gap-4 py-6 ${book ? "sm:grid-cols-2 lg:grid-cols-4" : "sm:grid-cols-3"}`}>
+          {book && (
+            <a href={book} target="_blank" rel="noopener noreferrer" className="flex items-center gap-3 rounded-2xl p-4 transition hover:opacity-90" style={{ background: "var(--mint)", color: "var(--base)" }}>
+              <span className="flex h-11 w-11 flex-shrink-0 items-center justify-center rounded-xl" style={{ background: "var(--base)", color: "var(--mint)" }}><Icon name="calendar" className="h-5 w-5" /></span>
+              <span><span className="block text-xs font-semibold uppercase tracking-widest">Book online</span><span className="text-lg font-semibold">HotDoc</span></span>
+            </a>
+          )}
           <a href={tel} className="flex items-center gap-3 rounded-2xl bg-navy-900 p-4 text-white hover:bg-navy-800">
             <span className="flex h-11 w-11 flex-shrink-0 items-center justify-center rounded-xl bg-clay-500"><Icon name="phone" className="h-5 w-5" /></span>
             <span><span className="block text-xs uppercase tracking-widest text-beige-200">Call reception to book</span><span className="text-lg font-semibold">{c.phone}</span></span>
@@ -135,8 +154,9 @@ export default function SydneyClinicPage({ c }: { c: SydneyClinic }) {
                 </Link>
               </div>
               <div className="lg:col-span-4">
-                <a href={tel} className="btn-primary w-full"><Icon name="phone" className="h-5 w-5" /> Call {c.phone}</a>
-                <p className="mt-2 text-center text-sm text-navy-600">Call {c.phone} to book at our {c.suburb} clinic.</p>
+                {book && <BookButton className="btn-primary mb-3 w-full" />}
+                <a href={tel} className={`${book ? "btn-secondary" : "btn-primary"} w-full`}><Icon name="phone" className="h-5 w-5" /> Call {c.phone}</a>
+                <p className="mt-2 text-center text-sm text-navy-600">{book ? "Book online or call" : `Call ${c.phone}`} to book at our {c.suburb} clinic.</p>
               </div>
             </div>
           </div>
@@ -165,11 +185,21 @@ export default function SydneyClinicPage({ c }: { c: SydneyClinic }) {
             <div className="rounded-2xl border border-clay-200 bg-clay-50 p-6">
               <h2 className="text-xl text-navy-900">How to book</h2>
               <p className="mt-2 text-navy-700">
-                Appointments are booked through <strong>{c.hostCentre} reception</strong>. Call{" "}
-                <a href={tel} className="font-semibold text-navy-900 underline">{c.phone}</a> and ask for a physiotherapy
-                appointment with Fletcher Physiotherapy.
+                {book ? (
+                  <>
+                    Book online through <strong>HotDoc</strong>, or call <strong>{c.hostCentre} reception</strong> on{" "}
+                    <a href={tel} className="font-semibold text-navy-900 underline">{c.phone}</a> and ask for a physiotherapy
+                    appointment with Fletcher Physiotherapy.
+                  </>
+                ) : (
+                  <>
+                    Appointments are booked through <strong>{c.hostCentre} reception</strong>. Call{" "}
+                    <a href={tel} className="font-semibold text-navy-900 underline">{c.phone}</a> and ask for a physiotherapy
+                    appointment with Fletcher Physiotherapy.
+                  </>
+                )}
               </p>
-              <div className="mt-4"><CallButton /></div>
+              <div className="mt-4 flex flex-wrap gap-3">{book && <BookButton />}<CallButton className={book ? "btn-secondary" : "btn-primary"} /></div>
             </div>
 
             <div className="prose-navy mt-10 space-y-4">
@@ -259,8 +289,9 @@ export default function SydneyClinicPage({ c }: { c: SydneyClinic }) {
                 <p className="mt-1 text-sm text-navy-100">Inside {c.hostCentre}</p>
                 <p className="mt-4 flex items-start gap-2 text-sm text-navy-100"><Icon name="pin" className="mt-0.5 h-4 w-4 flex-shrink-0 text-beige-200" /> {fullAddress}</p>
                 <p className="mt-2 flex items-center gap-2 text-sm text-navy-100"><Icon name="clock" className="h-4 w-4 text-beige-200" /> {c.days ? `Physio: ${c.days}` : "Call reception for physio days"}</p>
-                <CallButton className="btn-accent mt-5 w-full" />
-                <p className="mt-3 text-center text-xs text-navy-200">Bookings through clinic reception</p>
+                <BookButton className="btn-accent mt-5 w-full" />
+                {book && <a href={tel} className="mt-3 flex items-center justify-center gap-2 text-sm font-semibold text-beige-200 hover:text-white"><Icon name="phone" className="h-4 w-4" /> Or call {c.phone}</a>}
+                <p className="mt-3 text-center text-xs text-navy-200">{book ? "Online via HotDoc or through clinic reception" : "Bookings through clinic reception"}</p>
               </div>
               <div className="card">
                 <h2 className="text-lg text-navy-900">Can&rsquo;t get to the clinic?</h2>
@@ -276,16 +307,20 @@ export default function SydneyClinicPage({ c }: { c: SydneyClinic }) {
         <div className="container-px flex flex-col items-start justify-between gap-6 py-14 lg:flex-row lg:items-center">
           <div className="max-w-2xl">
             <h2 className="text-3xl text-white">Book physio at {c.hostCentre}</h2>
-            <p className="mt-3 text-navy-100">Call reception on {c.phone} and ask for Fletcher Physiotherapy.</p>
+            <p className="mt-3 text-navy-100">{book ? "Book online through HotDoc, or call" : "Call"} reception on {c.phone} and ask for Fletcher Physiotherapy.</p>
           </div>
-          <CallButton className="btn-accent" />
+          <BookButton className="btn-accent" />
         </div>
       </section>
 
       {/* Mobile bar: calls clinic reception (sits over the site-wide call bar on this page) */}
       <div className="fixed inset-x-0 bottom-0 z-50 grid grid-cols-2 gap-2 border-t border-navy-100 bg-white p-3 shadow-[0_-4px_16px_rgba(12,24,41,0.08)] md:hidden">
         <a href={tel} className="btn-primary w-full justify-center text-sm"><Icon name="phone" className="h-4 w-4" /> Call to book</a>
-        <a href={directions} target="_blank" rel="noopener noreferrer" className="btn-accent w-full justify-center text-sm"><Icon name="pin" className="h-4 w-4" /> Directions</a>
+        {book ? (
+          <a href={book} target="_blank" rel="noopener noreferrer" className="btn-accent w-full justify-center text-sm"><Icon name="calendar" className="h-4 w-4" /> Book online</a>
+        ) : (
+          <a href={directions} target="_blank" rel="noopener noreferrer" className="btn-accent w-full justify-center text-sm"><Icon name="pin" className="h-4 w-4" /> Directions</a>
+        )}
       </div>
 
       <script

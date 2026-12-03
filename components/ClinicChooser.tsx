@@ -42,8 +42,10 @@ export default function ClinicChooser() {
       day: c.days ?? "Call reception",
       address: `${c.streetAddress}, ${c.suburb} NSW ${c.postcode}`,
       photo: c.poster,
-      action: { label: `Call ${c.phone}`, href: telHref(c.phone), icon: "phone" },
-      note: "Bookings through clinic reception",
+      action: c.bookingUrl
+        ? { label: "Book online", href: c.bookingUrl, external: true, icon: "calendar" }
+        : { label: `Call ${c.phone}`, href: telHref(c.phone), icon: "phone" },
+      note: c.bookingUrl ? `Or call ${c.phone}` : "Bookings through clinic reception",
     })),
   ];
 
