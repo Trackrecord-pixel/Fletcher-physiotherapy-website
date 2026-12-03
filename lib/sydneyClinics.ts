@@ -27,7 +27,8 @@ export type SydneyClinic = {
   seoTitle?: string;         // <title> override
   bulkBilling?: boolean;     // bulk billing for eligible GPCCMP appointments (confirmed: all clinics)
   poster?: { src: string; alt: string }; // square promo image shown near the top of the page
-  geo?: { lat: number; lng: number };       // map pin for Google (schema)
+  geo?: { lat: number; lng: number };
+  bookingUrl?: string;        // online booking (e.g. HotDoc practitioner page) — shown as "Book online"       // map pin for Google (schema)
 };
 
 export const sydneyClinics: SydneyClinic[] = [
@@ -76,6 +77,7 @@ export const sydneyClinics: SydneyClinic[] = [
     postcode: "2150",
     geo: { lat: -33.8145, lng: 151.0016 },
     phone: "02 8320 9300",
+    bookingUrl: "https://www.hotdoc.com.au/medical-centres/parramatta-NSW-2150/parramatta-medical-and-dental-centre/doctors/daniel-lee-3",
     days: "Wednesdays, 9:00am – 4:30pm",
     hours: [{ dayOfWeek: "Wednesday", opens: "09:00", closes: "16:30" }],
     startDate: "18 November 2026",
@@ -83,7 +85,7 @@ export const sydneyClinics: SydneyClinic[] = [
     metaDescription:
       "Physio in Parramatta at Parramatta Medical and Dental Centre, 144 Marsden St. Pain, injuries and rehab. Bulk billing for eligible GPCCMP patients. DVA and NDIS.",
     intro:
-      "Physiotherapy inside Parramatta Medical and Dental Centre on Marsden Street — for pain, injuries, rehabilitation, balance and falls prevention. Book through the clinic's reception.",
+      "Physiotherapy inside Parramatta Medical and Dental Centre on Marsden Street — for pain, injuries, rehabilitation, balance and falls prevention. Book online through HotDoc or call the clinic's reception.",
     about: [
       "Fletcher Physiotherapy Parramatta consults inside Parramatta Medical and Dental Centre at 144 Marsden Street, in the Parramatta CBD. Working within a GP practice makes referrals simple and keeps your GP up to date — including for patients on a GP Chronic Condition Management Plan (GPCCMP).",
       "Our physiotherapy is led by an APA Titled Pain Physiotherapist with a Master of Science in Medicine (Pain Management). We help with persistent pain, back and neck pain, desk-related neck and shoulder pain, arthritis, injuries, and strength and balance — with practical goals that fit your work and home life.",
