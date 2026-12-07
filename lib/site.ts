@@ -113,6 +113,7 @@ export const conditionsNav: NavLink[] = [
   { label: "Arthritis Physiotherapy", href: "/arthritis-physiotherapy-newcastle" },
   { label: "Hip Replacement Rehab", href: "/hip-replacement-rehabilitation-newcastle" },
   { label: "Knee Replacement Rehab", href: "/knee-replacement-rehabilitation-newcastle" },
+  { label: "Knee & Hip Replacement Rehab Sydney", href: "/joint-replacement-rehabilitation-sydney" },
   { label: "Senior Exercise Programs", href: "/senior-exercise-programs-newcastle" },
 ];
 
