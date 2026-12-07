@@ -8,14 +8,17 @@ import OfferWindow from "@/components/OfferWindow";
 import { BreadcrumbSchema, FaqSchema } from "@/components/StructuredData";
 import { site } from "@/lib/site";
 import { sydneySuburbs } from "@/lib/sydneySuburbs";
+import { sydneyClinics } from "@/lib/sydneyClinics";
+
+const telHref = (phone: string) => `tel:+61${phone.replace(/\D/g, "").replace(/^0/, "")}`;
 
 const path = "/ndis-physiotherapy-sydney";
-const title = "NDIS Physiotherapy Sydney | Home Visits & Clinics";
+const title = "NDIS Physiotherapy Sydney | Registered NDIS Physiotherapist";
 const description =
   "NDIS physiotherapy in Sydney from a registered NDIS provider. At home or in our Parramatta, Yagoona and Blacktown clinics. Agency, plan and self-managed welcome.";
 
 export const metadata: Metadata = {
-  title: { absolute: `${title} | Fletcher` },
+  title: { absolute: title },
   description,
   alternates: { canonical: path },
   openGraph: {
@@ -119,8 +122,9 @@ export default function NdisSydneyPage() {
                 Fletcher Physiotherapy provides NDIS physiotherapy in Sydney at home and in clinic. We visit
                 participants around Sydney Olympic Park and the Inner West, the Parramatta area, the Hills District and
                 Bankstown–Yagoona, and consult at our{" "}
-                <Link href="/physiotherapy-parramatta" className="font-semibold underline">Parramatta</Link> and{" "}
-                <Link href="/physiotherapy-yagoona" className="font-semibold underline">Yagoona</Link> clinics. Because
+                <Link href="/physiotherapy-parramatta" className="font-semibold underline">Parramatta</Link>,{" "}
+                <Link href="/physiotherapy-yagoona" className="font-semibold underline">Yagoona</Link> and{" "}
+                <Link href="/physiotherapy-blacktown" className="font-semibold underline">Blacktown</Link> clinics. Because
                 we&rsquo;re a registered NDIS provider, we can see <strong>agency-managed, plan-managed and
                 self-managed</strong> participants.
               </p>
@@ -179,6 +183,31 @@ export default function NdisSydneyPage() {
               <Link href="/refer-a-patient" className="btn-primary mt-5">
                 Send a referral <Icon name="arrow" className="h-4 w-4" />
               </Link>
+            </div>
+
+            <div className="mt-10">
+              <h2 className="text-2xl text-navy-900 sm:text-3xl">NDIS physio at our Sydney clinics</h2>
+              <p className="mt-3 text-navy-700">
+                Prefer to come to us? NDIS participants can see a registered NDIS physiotherapist at our Parramatta, Yagoona and
+                Blacktown clinics. Let reception know you&rsquo;re an NDIS participant and how your plan is managed when you book.
+              </p>
+              <ul className="mt-5 grid gap-4 sm:grid-cols-3">
+                {sydneyClinics.map((c) => (
+                  <li key={c.slug} className="card flex flex-col">
+                    <h3 className="text-lg text-navy-900">
+                      <Link href={`/${c.slug}`} className="hover:underline">NDIS physio {c.suburb}</Link>
+                    </h3>
+                    <p className="mt-1 text-sm text-navy-600">{c.hostCentre}, {c.streetAddress}, {c.suburb}</p>
+                    <p className="mt-1 text-sm text-navy-600">{c.days ?? "Call reception for days"}</p>
+                    <div className="mt-4 flex flex-wrap gap-2">
+                      {c.bookingUrl && (
+                        <a href={c.bookingUrl} target="_blank" rel="noopener noreferrer" className="btn-primary text-sm"><Icon name="calendar" className="h-4 w-4" /> Book online</a>
+                      )}
+                      <a href={telHref(c.phone)} className={`${c.bookingUrl ? "btn-secondary" : "btn-primary"} text-sm`}><Icon name="phone" className="h-4 w-4" /> {c.phone}</a>
+                    </div>
+                  </li>
+                ))}
+              </ul>
             </div>
 
             <div className="mt-10">
