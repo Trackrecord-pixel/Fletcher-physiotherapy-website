@@ -535,53 +535,6 @@ export const posts: BlogPost[] = [
     ],
   },
   {
-    slug: "physiotherapy-for-dizziness-and-vertigo",
-    title: "Physiotherapy for Dizziness and Vertigo",
-    description:
-      "How physiotherapy helps with dizziness and vertigo, including common causes like BPPV, and why treatment can bring fast relief for many people.",
-    date: "2026-08-04",
-    readMins: 6,
-    excerpt:
-      "Dizziness and vertigo are unsettling and increase falls risk — but many causes respond quickly to the right physiotherapy. Here's how.",
-    sections: [
-      {
-        h2: "Dizziness is common — and often treatable",
-        body: [
-          "Dizziness and vertigo — the sensation that you or the room is spinning — are common, especially with age, and they can be frightening. They also increase the risk of falls, so they are worth taking seriously.",
-          "The encouraging news is that many causes of dizziness respond very well to physiotherapy, sometimes with rapid improvement.",
-        ],
-      },
-      {
-        h2: "A common cause: BPPV",
-        body: [
-          "One of the most common causes of vertigo is a condition called BPPV, where tiny crystals in the inner ear move out of place and confuse your balance system, triggering brief bouts of spinning — often when rolling over in bed or looking up.",
-          "BPPV can usually be assessed and treated with specific, gentle head-position techniques that reposition the crystals — many people notice a marked improvement quickly.",
-        ],
-      },
-      {
-        h2: "Other causes and vestibular rehabilitation",
-        body: [
-          "Not all dizziness is BPPV. Some people have ongoing balance or inner-ear issues that benefit from vestibular rehabilitation — a program of specific exercises that retrains the balance system over time.",
-          "A physiotherapist assesses which type of dizziness you have and tailors treatment accordingly, rather than applying a one-size-fits-all approach.",
-        ],
-      },
-      {
-        h2: "Why it matters for falls",
-        body: [
-          "Dizziness makes falls more likely, and the fear it creates can lead people to move less and lose strength. Treating the dizziness, and rebuilding steady confident movement, tackles both the cause and its knock-on effects.",
-          "If dizziness is new, severe, or comes with other symptoms such as weakness or trouble speaking, seek medical attention promptly to rule out other causes.",
-        ],
-      },
-      {
-        h2: "Care in your own home",
-        body: [
-          "For people whose dizziness makes travel difficult, home visit physiotherapy is ideal — assessment and treatment come to you, safely, in your own space.",
-          "Fletcher Physiotherapy assesses and treats dizziness and balance problems across Newcastle and Lake Macquarie. To arrange a visit, call 0404 791 756.",
-        ],
-      },
-    ],
-  },
-  {
     slug: "physiotherapy-for-neck-pain-and-posture",
     seoTitle: "What Helps Neck Pain? A Physio's Guide to Relief",
     title: "What Helps Neck Pain? A Physiotherapist's Guide to Relief and Posture",
@@ -1401,10 +1354,10 @@ export const posts: BlogPost[] = [
   },
   {
     slug: "physiotherapy-after-hospital-discharge",
-    seoTitle: "Rehab After Hospital Discharge: Options & Home Physio",
+    seoTitle: "Choosing Rehab After Hospital Discharge: 3 Options Compared",
     title: "Rehab After Hospital Discharge: Your Options and How Home Physio Helps",
     description:
-      "Coming home from hospital? The main rehabilitation options after discharge — inpatient, outpatient and home-based — and how home physiotherapy supports recovery.",
+      "Inpatient rehab centre, outpatient or rehab at home? How to choose rehabilitation after leaving hospital, who can refer you, and how home physio fits in.",
     date: "2026-04-10",
     readMins: 5,
     excerpt:

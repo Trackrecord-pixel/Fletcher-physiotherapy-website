@@ -236,7 +236,7 @@ export default function SydneyClinicPage({ c }: { c: SydneyClinic }) {
                   )}
                 </li>
                 <li><strong className="text-navy-900">DVA:</strong> Gold Card holders, and White Card holders for accepted conditions, with a GP referral.</li>
-                <li><strong className="text-navy-900">NDIS:</strong> registered NDIS provider ({site.ndisRegistrationNumber}) — agency-, plan- and self-managed participants.</li>
+                <li><strong className="text-navy-900">NDIS:</strong> registered NDIS provider ({site.ndisRegistrationNumber}) — agency-, plan- and self-managed participants. <Link href="/ndis-physiotherapy-sydney" className="font-semibold underline">NDIS physiotherapy in Sydney</Link></li>
                 <li><strong className="text-navy-900">Support at Home:</strong> physiotherapy through your provider.</li>
                 <li><strong className="text-navy-900">WorkCover:</strong> work injuries with an accepted workers compensation claim.</li>
                 <li><strong className="text-navy-900">CTP:</strong> motor vehicle accident injuries with an eligible NSW CTP claim.</li>
