@@ -38,6 +38,7 @@ const nextConfig = {
       { source: "/physiotherapy-putney", destination: "/physiotherapy-gladesville", permanent: true },
       { source: "/physiotherapy-denistone", destination: "/physiotherapy-eastwood", permanent: true },
       { source: "/physiotherapy-north-ryde", destination: "/physiotherapy-ryde", permanent: true },
+      { source: "/blog/physiotherapy-for-dizziness-and-vertigo", destination: "/falls-prevention-physiotherapy-newcastle", permanent: true },
       { source: "/blog/how-to-get-up-safely-after-a-fall", destination: "/blog/getting-up-safely-after-a-fall", permanent: true },
     ];
   },
