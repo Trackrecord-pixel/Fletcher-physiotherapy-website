@@ -82,8 +82,10 @@ export const sydneyClinics: SydneyClinic[] = [
     hours: [{ dayOfWeek: "Wednesday", opens: "09:00", closes: "16:30" }],
     startDate: "18 November 2026",
     bulkBilling: true,
+    h1: "Physiotherapy in Parramatta – Bulk Billing Available",
+    seoTitle: "Physio Parramatta | Bulk Billing & Online Booking | Fletcher",
     metaDescription:
-      "Physio in Parramatta at Parramatta Medical and Dental Centre, 144 Marsden St. Pain, injuries and rehab. Bulk billing for eligible GPCCMP patients. DVA and NDIS.",
+      "Physio in Parramatta at Parramatta Medical and Dental Centre, 144 Marsden St, Wednesdays. Book online on HotDoc. Bulk billing for eligible GPCCMP patients.",
     intro:
       "Physiotherapy inside Parramatta Medical and Dental Centre on Marsden Street — for pain, injuries, rehabilitation, balance and falls prevention. Book online through HotDoc or call the clinic's reception.",
     about: [
