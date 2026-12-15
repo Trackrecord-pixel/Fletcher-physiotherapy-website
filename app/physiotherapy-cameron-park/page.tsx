@@ -5,7 +5,7 @@ import { suburbs } from "@/lib/site";
 const s = suburbs.find((x) => x.slug === "physiotherapy-cameron-park")!;
 
 export const metadata: Metadata = {
-  title: "Physiotherapy Cameron Park NSW",
+  title: { absolute: "Physio Cameron Park | Home Visit Physiotherapy | Fletcher" },
   description:
     "Physiotherapy in Cameron Park, Lake Macquarie NSW. Home visit physio for older adults, NDIS, Support at Home and falls prevention.",
   alternates: { canonical: "/physiotherapy-cameron-park" },
@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     type: "website",
     siteName: "Fletcher Physiotherapy",
     locale: "en_AU",
-    title: "Physiotherapy Cameron Park NSW",
+    title: "Physio Cameron Park | Home Visit Physiotherapy | Fletcher",
     description:
       "Physiotherapy in Cameron Park, Lake Macquarie NSW. Home visit physio for older adults, NDIS, Support at Home and falls prevention.",
     url: "/physiotherapy-cameron-park",
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Physiotherapy Cameron Park NSW",
+    title: "Physio Cameron Park | Home Visit Physiotherapy | Fletcher",
     description:
       "Physiotherapy in Cameron Park, Lake Macquarie NSW. Home visit physio for older adults, NDIS, Support at Home and falls prevention.",
     images: ["/images/og-default.png"],

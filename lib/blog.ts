@@ -21,8 +21,8 @@ export const posts: BlogPost[] = [
   {
     slug: "gp-care-plan-physiotherapy-at-home",
     title: "Using a GP Chronic Condition Management Plan for Physiotherapy at Home",
-    seoTitle: "GP Care Plan Physio at Home: How Medicare Works (2026)",
-    description: "How the GP Chronic Condition Management Plan (GPCCMP) covers physiotherapy: 5 allied health services a year, referral rules and using it for home visits in Sydney.",
+    seoTitle: "GP Care Plan Physio: How the 5 Medicare Visits Work (2026)",
+    description: "Up to 5 Medicare-subsidised allied health visits a year under a GP care plan (GPCCMP): who is eligible, how referrals work, bulk billing and home visits.",
     date: "2026-11-19",
     readMins: 6,
     excerpt: "A GP Chronic Condition Management Plan can help pay for up to 5 allied health services a year, including physiotherapy at home. Here's how it works in 2026.",
@@ -81,7 +81,7 @@ export const posts: BlogPost[] = [
   {
     slug: "dva-physiotherapy-at-home",
     title: "DVA Physiotherapy at Home: A Guide for Veterans and Families",
-    seoTitle: "DVA Physiotherapy at Home: Gold & White Card Guide",
+    seoTitle: "DVA Physio: Gold & White Card, Referrals & No-Gap Fees",
     description: "How DVA-funded physiotherapy at home works: Gold and White Card coverage, GP referrals, the 12-session cycle, TPI exemptions and changes from 1 July 2027.",
     date: "2026-11-19",
     readMins: 6,
