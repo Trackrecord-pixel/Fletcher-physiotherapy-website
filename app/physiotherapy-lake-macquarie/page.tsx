@@ -5,25 +5,25 @@ import { suburbs } from "@/lib/site";
 const s = suburbs.find((x) => x.slug === "physiotherapy-lake-macquarie")!;
 
 export const metadata: Metadata = {
-  title: "Physiotherapy Lake Macquarie NSW",
+  title: { absolute: "Physio Lake Macquarie | Home Visits & Pain Physio | Fletcher" },
   description:
-    "Home visit physio across Lake Macquarie — Warners Bay, Belmont, Charlestown, Cardiff, Toronto, Swansea. NDIS, Support at Home and falls prevention.",
+    "Physio across Lake Macquarie: home visits in Warners Bay, Belmont, Charlestown, Toronto and more, or our Jesmond clinic. Persistent pain, NDIS, Support at Home.",
   alternates: { canonical: "/physiotherapy-lake-macquarie" },
   openGraph: {
     type: "website",
     siteName: "Fletcher Physiotherapy",
     locale: "en_AU",
-    title: "Physiotherapy Lake Macquarie NSW",
+    title: "Physio Lake Macquarie | Home Visits & Pain Physio | Fletcher",
     description:
-      "Home visit physio across Lake Macquarie — Warners Bay, Belmont, Charlestown, Cardiff, Toronto, Swansea. NDIS, Support at Home and falls prevention.",
+      "Physio across Lake Macquarie: home visits in Warners Bay, Belmont, Charlestown, Toronto and more, or our Jesmond clinic. Persistent pain, NDIS, Support at Home.",
     url: "/physiotherapy-lake-macquarie",
     images: [{ url: "/images/og-default.png", width: 1200, height: 630, alt: "Fletcher Physiotherapy home visit physiotherapy" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Physiotherapy Lake Macquarie NSW",
+    title: "Physio Lake Macquarie | Home Visits & Pain Physio | Fletcher",
     description:
-      "Home visit physio across Lake Macquarie — Warners Bay, Belmont, Charlestown, Cardiff, Toronto, Swansea. NDIS, Support at Home and falls prevention.",
+      "Physio across Lake Macquarie: home visits in Warners Bay, Belmont, Charlestown, Toronto and more, or our Jesmond clinic. Persistent pain, NDIS, Support at Home.",
     images: ["/images/og-default.png"],
   },
 };
