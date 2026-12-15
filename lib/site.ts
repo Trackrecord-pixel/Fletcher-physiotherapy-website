@@ -977,7 +977,7 @@ export const suburbs: Suburb[] = [
     intro:
       "Fletcher Physiotherapy provides home visit physiotherapy right across Lake Macquarie, bringing experienced mobile aged care, NDIS and Support at Home physiotherapy to residents around Australia's largest coastal saltwater lake.",
     local:
-      "Lake Macquarie is one of the largest local government areas in NSW and has a significantly older age profile than Newcastle, with many retirees settled here for the lakeside lifestyle. Our physiotherapists visit homes right around the lake — from Warners Bay and Belmont to Charlestown, Cardiff, Toronto and Swansea — supporting people who find travelling to a clinic difficult.",
+      "Lake Macquarie is one of the largest local government areas in NSW and has a significantly older age profile than Newcastle, with many retirees settled here for the lakeside lifestyle. Our physiotherapists visit homes right around the lake — from Warners Bay and Belmont to Charlestown, Cardiff, Toronto and Swansea — supporting people who find travelling to a clinic difficult. Care is led by Daniel Lee, an APA Titled Pain Physiotherapist, so we also see people living with persistent pain — at home, or at our Jesmond clinic in Newcastle on Mondays.",
     nearby: ["Warners Bay", "Belmont", "Charlestown", "Cardiff", "Toronto", "Swansea"],
     postcode: "2280",
     localArea:
