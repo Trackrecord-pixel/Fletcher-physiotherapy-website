@@ -229,13 +229,14 @@ export default function SydneyClinicPage({ c }: { c: SydneyClinic }) {
                   {c.bulkBilling ? (
                     <>
                       bulk billed for eligible patients referred under a GP Chronic Condition Management Plan —{" "}
-                      <Link href="/bulk-billing-physiotherapy-yagoona" className="font-semibold text-euc-700 underline underline-offset-4">how it works</Link>.
+                      <Link href="/bulk-billing-physiotherapy-yagoona" className="font-semibold text-euc-700 underline underline-offset-4">how it works</Link> ·{" "}
+                      <Link href="/blog/gp-care-plan-physiotherapy-at-home" className="font-semibold text-euc-700 underline underline-offset-4">GP care plan guide</Link>.
                     </>
                   ) : (
                     "with a GP Chronic Condition Management Plan referral, eligible patients may claim a Medicare rebate."
                   )}
                 </li>
-                <li><strong className="text-navy-900">DVA:</strong> Gold Card holders, and White Card holders for accepted conditions, with a GP referral.</li>
+                <li><strong className="text-navy-900">DVA:</strong> Gold Card holders, and White Card holders for accepted conditions, with a GP referral. <Link href="/blog/dva-physiotherapy-at-home" className="font-semibold underline">DVA physio guide</Link></li>
                 <li><strong className="text-navy-900">NDIS:</strong> registered NDIS provider ({site.ndisRegistrationNumber}) — agency-, plan- and self-managed participants. <Link href="/ndis-physiotherapy-sydney" className="font-semibold underline">NDIS physiotherapy in Sydney</Link></li>
                 <li><strong className="text-navy-900">Support at Home:</strong> physiotherapy through your provider.</li>
                 <li><strong className="text-navy-900">WorkCover:</strong> work injuries with an accepted workers compensation claim.</li>
