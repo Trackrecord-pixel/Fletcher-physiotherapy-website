@@ -3,7 +3,7 @@ import LandingPage from "@/components/LandingPage";
 import { landingPages } from "@/lib/landing";
 
 const c = landingPages["home-visit-physiotherapy-sydney"];
-const title = "Home Visit Physio Sydney | Mobile Physiotherapist";
+const title = "Home Visit Physio Sydney | Physiotherapy at Home";
 const description = "Mobile physiotherapy at home around Sydney Olympic Park, the Inner West, Parramatta and Bankstown. NDIS, Support at Home, DVA and private clients.";
 
 export const metadata: Metadata = {
