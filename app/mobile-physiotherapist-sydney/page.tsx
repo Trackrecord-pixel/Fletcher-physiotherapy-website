@@ -3,8 +3,8 @@ import LandingPage from "@/components/LandingPage";
 import { landingPages } from "@/lib/landing";
 
 const c = landingPages["mobile-physiotherapist-sydney"];
-const title = "Mobile Physio Sydney | Home Visit Physiotherapist";
-const description = "Mobile physio at your home or apartment around Sydney Olympic Park, the Inner West, Parramatta and Bankstown. NDIS, Support at Home, DVA and private.";
+const title = "Mobile Physiotherapist Sydney | Mobile Physio";
+const description = "Mobile physiotherapist coming to your home or apartment across Sydney: Olympic Park, Inner West, Ryde, Parramatta and Bankstown. NDIS, Support at Home, DVA."
 
 export const metadata: Metadata = {
   title: { absolute: `${title} | Fletcher` },
