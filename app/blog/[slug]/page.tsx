@@ -70,7 +70,7 @@ export default async function ArticlePage({
   const others = posts.filter((p) => p.slug !== post.slug).slice(0, 3);
   // Sydney-focused posts point readers to Sydney home visit and onsite pages.
   const isSydney = post.slug.includes("hills-district") || post.slug.includes("sydney");
-  const related = isSydney
+  const related = post.relatedLinks ?? (isSydney
     ? [
         { label: "Home Visit Physiotherapy Sydney", href: "/home-visit-physiotherapy-sydney" },
         { label: "Onsite Workplace Physiotherapy", href: "/onsite-physiotherapy" },
@@ -86,7 +86,7 @@ export default async function ArticlePage({
         { label: "NDIS Physiotherapy Newcastle", href: "/ndis-physiotherapy-newcastle" },
         { label: "Support at Home Physiotherapy Newcastle", href: "/support-at-home-physiotherapy-newcastle" },
         { label: "Senior Exercise Programs Newcastle", href: "/senior-exercise-programs-newcastle" },
-      ];
+      ]);
 
   const schema = {
     "@context": "https://schema.org",
@@ -202,6 +202,18 @@ export default async function ArticlePage({
             reviewed={fmt(post.updated ?? post.date).replace(/^\d+ /, "")}
           />
 
+          {post.cta ? (
+          <div className="mt-10 rounded-2xl bg-sand p-7 text-center">
+            <p className="font-serif text-xl text-navy-900">{post.cta.title}</p>
+            <p className="mt-2 text-navy-600">{post.cta.text}</p>
+            <div className="mt-5 flex flex-col justify-center gap-3 sm:flex-row">
+              <Link href={post.cta.href} className="btn-primary">{post.cta.label}</Link>
+              <a href={site.phoneHref} className="btn-secondary">
+                <Icon name="phone" className="h-5 w-5" /> {site.phone}
+              </a>
+            </div>
+          </div>
+          ) : (
           <div className="mt-10 rounded-2xl bg-sand p-7 text-center">
             <p className="font-serif text-xl text-navy-900">
               {isSydney ? (post.slug.includes("hills-district") ? "Physio at home or at work in the Hills District" : "Home visit physiotherapy across Sydney") : "Need home visit physiotherapy?"}
@@ -221,6 +233,7 @@ export default async function ArticlePage({
               </a>
             </div>
           </div>
+          )}
 
           <div className="mt-12">
             <h2 className="text-xl text-navy-900">Explore our services</h2>
