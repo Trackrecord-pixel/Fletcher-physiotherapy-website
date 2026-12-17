@@ -15,6 +15,10 @@ export type BlogPost = {
   faqs?: { q: string; a: string }[];
   /** Reputable references the article draws on. */
   sources?: { label: string; url: string }[];
+  /** Optional call-to-action box that replaces the default home-visit box. */
+  cta?: { title: string; text: string; href: string; label: string };
+  /** Optional service links that replace the default "Explore our services" list. */
+  relatedLinks?: { label: string; href: string }[];
 };
 
 export const posts: BlogPost[] = [
@@ -536,6 +540,20 @@ export const posts: BlogPost[] = [
   },
   {
     slug: "physiotherapy-for-neck-pain-and-posture",
+    cta: {
+      title: "See a physio for neck pain",
+      text: "Clinics in Jesmond, Yagoona, Parramatta and Blacktown, or home visits. Bulk billing at our clinics for eligible GP care plan patients.",
+      href: "/neck-pain-physiotherapy",
+      label: "Neck pain physiotherapy",
+    },
+    relatedLinks: [
+      { label: "Neck Pain & Headache Physiotherapy", href: "/neck-pain-physiotherapy" },
+      { label: "Shoulder Pain Physiotherapy", href: "/shoulder-pain-physiotherapy" },
+      { label: "Onsite Workplace Physiotherapy", href: "/onsite-physiotherapy" },
+      { label: "Physiotherapy Parramatta", href: "/physiotherapy-parramatta" },
+      { label: "Physiotherapy Yagoona", href: "/physiotherapy-yagoona" },
+      { label: "Physiotherapy Jesmond", href: "/physiotherapy-jesmond" },
+    ],
     seoTitle: "What Helps Neck Pain? A Physio's Guide to Relief",
     title: "What Helps Neck Pain? A Physiotherapist's Guide to Relief and Posture",
     description:

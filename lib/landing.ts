@@ -73,7 +73,7 @@ export const landingPages: Record<string, LandingContent> = {
     breadcrumbParent: { name: "Services", href: "/services" },
     sectionIds: { "Neck-related headaches": "neck-related-headaches" },
     eyebrow: "Neck Pain Physiotherapy",
-    h1: "Neck pain and headache physiotherapy",
+    h1: "Physio for neck pain and headaches",
     serviceName: "Neck Pain Physiotherapy",
     intro:
       "Physiotherapy for neck pain, stiffness, restricted movement and neck-related headaches — in clinic at Jesmond, Yagoona, Parramatta and Blacktown, or at home.",
@@ -113,11 +113,37 @@ export const landingPages: Record<string, LandingContent> = {
           "Treatment may include targeted strengthening, mobility exercises, hands-on treatment where appropriate, and advice on activity, sleep and workstation set-up. We progress your program as symptoms settle so you can manage independently.",
         ],
       },
+      {
+        h2: "Your first appointment",
+        body: ["A first session usually runs through four steps:"],
+        list: [
+          "A conversation about when the pain started, what eases or aggravates it, and your goals",
+          "A physical assessment of neck, upper-back and shoulder movement, strength and nerve function",
+          "A clear explanation of what we think is going on and what to do next",
+          "A short home exercise plan, and treatment where appropriate",
+        ],
+      },
+      {
+        h2: "Desk work and neck pain",
+        body: [
+          "Long periods at a screen are a common trigger. There is no single perfect posture — changing position regularly, setting the screen at eye level and building movement breaks into the day usually matter more.",
+          "For workplaces, we also provide onsite physiotherapy with workstation reviews and early assessment of neck and shoulder strain.",
+        ],
+      },
+      {
+        h2: "Where we see neck pain",
+        body: [
+          "Clinics: Jesmond (Mondays), Yagoona (Tuesdays), Parramatta (Wednesdays, with online booking on HotDoc) and Blacktown (Fridays). Bulk billing is available at our clinics for eligible patients with a GP Chronic Condition Management Plan (GPCCMP).",
+          "If getting to a clinic is difficult, we can also see you at home across Sydney, Newcastle, Lake Macquarie and the Central Coast.",
+        ],
+      },
     ],
     faqs: [
       { q: "Can physiotherapy help headaches?", a: "Physiotherapy may help headaches that are associated with neck dysfunction (cervicogenic headaches). We assess whether your neck may be contributing and refer to your GP if another cause is suspected." },
       { q: "Is neck manipulation necessary?", a: "No. Many people improve with exercise and gentle hands-on treatment. Any manual therapy is discussed with you first and only used where appropriate." },
       { q: "I hurt my neck in a car accident — can you help?", a: "Yes. We see patients with eligible NSW CTP claims. Bring your claim details to your first appointment." },
+      { q: "Do I need a referral to see a physio for neck pain?", a: "No. You can book privately without a referral. A GP referral under a GP Chronic Condition Management Plan is needed for Medicare-subsidised sessions." },
+      { q: "When should I see a doctor instead?", a: "See your GP or seek urgent care if neck pain follows a significant injury, or comes with fever, unexplained weight loss, new weakness or numbness, dizziness, visual changes or trouble speaking. Call 000 in an emergency." },
     ],
     related: [
       { label: "Lower back pain physiotherapy", href: "/lower-back-pain-physiotherapy" },
@@ -125,6 +151,10 @@ export const landingPages: Record<string, LandingContent> = {
       { label: "CTP physiotherapy", href: "/ctp-physiotherapy" },
       { label: "Physiotherapy in Yagoona", href: "/physiotherapy-yagoona" },
       { label: "Article: neck pain and posture", href: "/blog/physiotherapy-for-neck-pain-and-posture" },
+      { label: "Onsite workplace physiotherapy", href: "/onsite-physiotherapy" },
+      { label: "Physiotherapy Parramatta (clinic)", href: "/physiotherapy-parramatta" },
+      { label: "Physiotherapy Blacktown (clinic)", href: "/physiotherapy-blacktown" },
+      { label: "Physiotherapy Jesmond (clinic)", href: "/physiotherapy-jesmond" },
     ],
     ctaTitle: "Book neck pain physiotherapy",
   },
