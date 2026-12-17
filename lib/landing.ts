@@ -1237,6 +1237,7 @@ export const landingPages: Record<string, LandingContent> = {
       { label: "Aged Care Physiotherapy Newcastle", href: "/aged-care-physiotherapy-newcastle" },
       { label: "NDIS Physiotherapy Newcastle", href: "/ndis-physiotherapy-newcastle" },
       { label: "Falls Prevention Physiotherapy Newcastle", href: "/falls-prevention-physiotherapy-newcastle" },
+      { label: "In Sydney? Mobile Physiotherapist Sydney", href: "/mobile-physiotherapist-sydney" },
     ],
     ctaTitle: "Book a mobile physiotherapist in Newcastle",
   },
