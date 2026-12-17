@@ -3,8 +3,8 @@ import LandingPage from "@/components/LandingPage";
 import { landingPages } from "@/lib/landing";
 
 const c = landingPages["neck-pain-physiotherapy"];
-const title = "Neck Pain & Headache Physio | Sydney & Newcastle";
-const description = "Physio for neck pain, stiffness and neck-related headaches at our Jesmond, Yagoona, Parramatta and Blacktown clinics, or at home. Mobility and hands-on care.";
+const title = "Physio for Neck Pain & Headaches | Sydney & Newcastle";
+const description = "Physio for neck pain, stiffness and neck-related headaches in Jesmond, Yagoona, Parramatta and Blacktown, or at home. Bulk billing for eligible patients.";
 
 export const metadata: Metadata = {
   title: { absolute: `${title} | Fletcher` },
