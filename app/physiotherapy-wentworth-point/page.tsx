@@ -3,7 +3,7 @@ import SydneySuburbPage from "@/components/SydneySuburbPage";
 import { sydneySuburbs } from "@/lib/sydneySuburbs";
 
 const s = sydneySuburbs.find((x) => x.slug === "physiotherapy-wentworth-point")!;
-const title = "Home Visit Physio Wentworth Point | Fletcher";
+const title = "Physio Wentworth Point | Home Visits | Fletcher";
 
 export const metadata: Metadata = {
   title: { absolute: title },

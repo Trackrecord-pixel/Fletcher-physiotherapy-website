@@ -42,21 +42,60 @@ const allClinics = [
 const homeAreas = [
   {
     title: "Sydney",
-    href: "/home-visit-physiotherapy-sydney",
-    text: "Sydney Olympic Park and the Inner West, the Parramatta area, the Hills and Bankstown–Yagoona.",
-    suburbs: ["Sydney Olympic Park", "Homebush", "Strathfield", "Concord", "Rhodes", "Lidcombe", "Auburn", "Parramatta", "Bankstown"],
+    href: "/physiotherapy-sydney",
+    text: "Clinics in Parramatta, Yagoona and Blacktown, plus home visits around Sydney Olympic Park, the Inner West, Ryde and Parramatta.",
+    links: [
+      { label: "Mobile physio Sydney", href: "/mobile-physiotherapist-sydney" },
+      { label: "NDIS physio Sydney", href: "/ndis-physiotherapy-sydney" },
+      { label: "Aged care physio Sydney", href: "/aged-care-physiotherapy-sydney" },
+    ],
+    suburbs: [
+      { name: "Sydney Olympic Park", href: "/physiotherapy-sydney-olympic-park" },
+      { name: "Wentworth Point", href: "/physiotherapy-wentworth-point" },
+      { name: "Rhodes", href: "/physiotherapy-rhodes" },
+      { name: "Concord", href: "/physiotherapy-concord" },
+      { name: "Homebush", href: "/physiotherapy-homebush" },
+      { name: "Strathfield", href: "/physiotherapy-strathfield" },
+      { name: "Burwood", href: "/physiotherapy-burwood" },
+      { name: "Ashfield", href: "/physiotherapy-ashfield" },
+      { name: "Ryde", href: "/physiotherapy-ryde" },
+      { name: "Auburn", href: "/physiotherapy-auburn" },
+      { name: "Granville", href: "/physiotherapy-granville" },
+      { name: "Bankstown", href: "/physiotherapy-bankstown" },
+    ],
   },
   {
     title: "Newcastle & Lake Macquarie",
     href: "/home-visit-physiotherapy-newcastle",
-    text: "Our home-visit service across Newcastle, Lake Macquarie and the lower Hunter.",
-    suburbs: ["Newcastle", "Charlestown", "Lambton", "Wallsend", "Warners Bay", "Belmont", "Toronto", "Maitland"],
+    text: "Our clinic in Jesmond, plus home visits across Newcastle, Lake Macquarie and the lower Hunter.",
+    links: [
+      { label: "Mobile physio Newcastle", href: "/mobile-physiotherapist-newcastle" },
+      { label: "NDIS physio Newcastle", href: "/ndis-physiotherapy-newcastle" },
+      { label: "Lake Macquarie", href: "/physiotherapy-lake-macquarie" },
+    ],
+    suburbs: [
+      { name: "Newcastle", href: "/physiotherapy-newcastle" },
+      { name: "Charlestown", href: "/physiotherapy-charlestown" },
+      { name: "Lambton", href: "/physiotherapy-lambton" },
+      { name: "Wallsend", href: "/physiotherapy-wallsend" },
+      { name: "Warners Bay", href: "/physiotherapy-warners-bay" },
+      { name: "Belmont", href: "/physiotherapy-belmont" },
+      { name: "Cameron Park", href: "/physiotherapy-cameron-park" },
+      { name: "Toronto", href: "/physiotherapy-toronto" },
+      { name: "Maitland", href: "/physiotherapy-maitland" },
+    ],
   },
   {
     title: "Central Coast",
     href: "/physiotherapy-central-coast",
     text: "Home visits across the Central Coast, from Gosford to Wyong.",
-    suburbs: ["Gosford", "Erina", "Wyong", "Tuggerah"],
+    links: [] as { label: string; href: string }[],
+    suburbs: [
+      { name: "Gosford", href: "/physiotherapy-gosford" },
+      { name: "Erina", href: "/physiotherapy-erina" },
+      { name: "Wyong", href: "/physiotherapy-wyong" },
+      { name: "Tuggerah", href: "/physiotherapy-tuggerah" },
+    ],
   },
 ];
 
@@ -272,15 +311,31 @@ export default function HomePage() {
           <div className="mt-10 grid gap-5 md:grid-cols-3">
             {homeAreas.map((a, i) => (
               <Reveal key={a.title}>
-                <Link href={a.href} className="group flex h-full flex-col rounded-3xl border border-beige-200 bg-cream p-7 transition-[transform,box-shadow,border-color,background-color] duration-300 hover:-translate-y-1 hover:border-euc-200 hover:bg-white hover:shadow-card-hover">
+                <div className="flex h-full flex-col rounded-3xl border border-beige-200 bg-cream p-7 transition-[border-color,background-color] duration-300 hover:border-euc-200 hover:bg-white">
                   <Icon name="home" className="h-6 w-6 text-euc-600" />
-                  <h3 className="mt-4 text-2xl text-navy-900">{a.title}</h3>
+                  <h3 className="mt-4 text-2xl text-navy-900"><Link href={a.href} className="hover:text-euc-700">{a.title}</Link></h3>
                   <p className="mt-2 text-sm leading-relaxed text-navy-600">{a.text}</p>
-                  <p className="mt-4 text-xs leading-relaxed text-navy-500">{a.suburbs.join(" · ")}</p>
-                  <span className="mt-auto inline-flex items-center gap-2 pt-6 text-sm font-semibold text-euc-700">
+                  {a.links.length > 0 && (
+                    <ul className="mt-4 flex flex-wrap gap-2">
+                      {a.links.map((l) => (
+                        <li key={l.href}>
+                          <Link href={l.href} className="inline-block rounded-full border border-beige-300 px-3 py-1 text-xs font-semibold text-navy-700 hover:border-euc-600 hover:text-euc-700">{l.label}</Link>
+                        </li>
+                      ))}
+                    </ul>
+                  )}
+                  <p className="mt-4 text-xs leading-relaxed text-navy-500">
+                    {a.suburbs.map((sb, j) => (
+                      <span key={sb.href}>
+                        <Link href={sb.href} className="hover:text-euc-700 hover:underline">{sb.name}</Link>
+                        {j < a.suburbs.length - 1 ? " · " : ""}
+                      </span>
+                    ))}
+                  </p>
+                  <Link href={a.href} className="group mt-auto inline-flex items-center gap-2 pt-6 text-sm font-semibold text-euc-700">
                     Explore this area <Icon name="arrow" className="h-4 w-4 transition-transform group-hover:translate-x-1" />
-                  </span>
-                </Link>
+                  </Link>
+                </div>
               </Reveal>
             ))}
           </div>
