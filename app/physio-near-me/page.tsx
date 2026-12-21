@@ -182,7 +182,7 @@ export default function PhysioNearMePage() {
               <h3 className="mt-3 text-lg text-navy-900">Home visits — Sydney</h3>
               <p className="mt-2 flex-grow text-sm text-navy-600">Around Sydney Olympic Park and the Inner West, the Parramatta area, the Hills and Bankstown–Yagoona.</p>
               <OfferWindow>
-                <p className="mt-3 rounded-lg bg-clay-50 px-3 py-2 text-xs text-navy-700">Free phone consultation for new Sydney clients until 31 Dec 2026, to check whether a home visit suits you. Standard fees apply to sessions.</p>
+                <p className="mt-3 rounded-lg bg-clay-50 px-3 py-2 text-xs text-navy-700">Free phone consultation for new Sydney clients until 31 Mar 2027, to check whether a home visit suits you. Standard fees apply to sessions.</p>
               </OfferWindow>
               <Link href="/physiotherapy-sydney" className="btn-secondary mt-4 w-full">Sydney details</Link>
             </div>
