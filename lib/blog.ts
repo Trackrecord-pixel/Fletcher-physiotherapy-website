@@ -422,6 +422,20 @@ export const posts: BlogPost[] = [
   },
   {
     slug: "ndis-changes-october-2026-physiotherapy",
+    cta: {
+      title: "NDIS physio at home or in clinic",
+      text: "Registered NDIS provider (NDIS0023718). Agency-, plan- and self-managed participants across Sydney and Newcastle.",
+      href: "/ndis-physiotherapy-sydney",
+      label: "NDIS physio Sydney",
+    },
+    relatedLinks: [
+      { label: "NDIS Physiotherapy Sydney", href: "/ndis-physiotherapy-sydney" },
+      { label: "NDIS Physiotherapy Newcastle", href: "/ndis-physiotherapy-newcastle" },
+      { label: "Refer a Participant", href: "/refer-a-patient" },
+      { label: "Home Visit Physiotherapy Sydney", href: "/home-visit-physiotherapy-sydney" },
+      { label: "Physiotherapy Parramatta", href: "/physiotherapy-parramatta" },
+      { label: "Physiotherapy Blacktown", href: "/physiotherapy-blacktown" },
+    ],
     title: "NDIS Changes from 1 October 2026: What They Mean for Your Physio",
     seoTitle: "NDIS Changes October 2026: What They Mean for Physio",
     description: "NDIS improved daily living budgets drop 10% from 1 October 2026 as plans are reassessed or renewed. What it means for physio and how to make sessions count.",
@@ -1091,6 +1105,20 @@ export const posts: BlogPost[] = [
   },
   {
     slug: "choosing-the-right-walking-aid",
+    cta: {
+      title: "Not sure which walking aid suits you?",
+      text: "A physio can check your walking aid and set it up at home, across Sydney, Newcastle, Lake Macquarie and the Central Coast.",
+      href: "/home-visits",
+      label: "Home visit physiotherapy",
+    },
+    relatedLinks: [
+      { label: "Falls Prevention Physiotherapy", href: "/falls-prevention-physiotherapy-newcastle" },
+      { label: "Aged Care Physiotherapy Sydney", href: "/aged-care-physiotherapy-sydney" },
+      { label: "Aged Care Physiotherapy Newcastle", href: "/aged-care-physiotherapy-newcastle" },
+      { label: "Home Visit Physiotherapy Sydney", href: "/home-visit-physiotherapy-sydney" },
+      { label: "Home Visit Physiotherapy Newcastle", href: "/home-visit-physiotherapy-newcastle" },
+      { label: "Support at Home Physiotherapy Sydney", href: "/support-at-home-physiotherapy-sydney" },
+    ],
     title: "Cane or Walker? How to Choose the Right Walking Aid",
     description:
       "Do you need a cane, walking frame or rollator? A physio's guide to choosing the right walking aid, who assesses you for one, correct height and safe use.",
