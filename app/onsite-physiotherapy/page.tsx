@@ -233,6 +233,31 @@ export default function OnsitePhysiotherapyPage() {
         </div>
       </section>
 
+      {/* Related services */}
+      <section className="section-py bg-white">
+        <div className="container-px">
+          <h2 className="text-2xl text-navy-900 sm:text-3xl">Related services</h2>
+          <ul className="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+            {[
+              { label: "Aged care facility partnerships", href: "/aged-care-facility-partnerships" },
+              { label: "Workers compensation physiotherapy", href: "/workers-compensation-physiotherapy" },
+              { label: "Neck pain and headaches", href: "/neck-pain-physiotherapy" },
+              { label: "Lower back pain", href: "/lower-back-pain-physiotherapy" },
+              { label: "Shoulder pain", href: "/shoulder-pain-physiotherapy" },
+              { label: "Physiotherapy Parramatta (clinic)", href: "/physiotherapy-parramatta" },
+              { label: "Physiotherapy Blacktown (clinic)", href: "/physiotherapy-blacktown" },
+              { label: "Home visit physiotherapy Sydney", href: "/home-visit-physiotherapy-sydney" },
+            ].map((r) => (
+              <li key={r.href}>
+                <Link href={r.href} className="flex items-center justify-between gap-3 rounded-2xl border border-navy-100 bg-white p-4 font-semibold text-navy-800 hover:border-euc-600 hover:text-euc-700">
+                  {r.label} <Icon name="arrow" className="h-4 w-4" />
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
       {/* FAQ */}
       <section className="section-py bg-white">
         <div className="container-px max-w-3xl">
