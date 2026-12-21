@@ -252,7 +252,7 @@ export default function NdisSydneyPage() {
                 <div className="card border-clay-200 bg-clay-50">
                   <p className="text-sm font-semibold text-navy-900">FREE phone consultation for new Sydney clients</p>
                   <p className="mt-2 text-xs leading-relaxed text-navy-600">
-                    Until 31 December 2026. Phone consultations only; not a substitute for a full assessment;
+                    Until 31 March 2027. Phone consultations only; not a substitute for a full assessment;
                     subject to availability.
                   </p>
                 </div>
