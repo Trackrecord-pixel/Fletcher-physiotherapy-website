@@ -147,17 +147,23 @@ export default function HomePage() {
             Sydney, Newcastle and the Central Coast; onsite programs for Sydney workplaces.
           </p>
           <div className="mt-9 flex flex-col items-center justify-center gap-3 sm:flex-row">
+            <Link href="/home-visits" className="btn-accent w-full min-w-[200px] sm:w-auto">
+              Book a Home Visit
+            </Link>
             <Link href="/find-a-clinic" className="btn-outline w-full min-w-[200px] sm:w-auto">
               Find a Clinic
-            </Link>
-            <Link href="/home-visits" className="btn-outline w-full min-w-[200px] sm:w-auto">
-              Book a Home Visit
             </Link>
             <Link href="/onsite-physiotherapy" className="btn-outline w-full min-w-[200px] sm:w-auto">
               Onsite for Workplaces
             </Link>
           </div>
-          <p className="mt-6 hidden text-sm text-[#c9d6d1] sm:block">
+          <p className="mt-5 text-sm text-[#c9d6d1]">
+            Home visits in{" "}
+            <Link href="/home-visit-physiotherapy-sydney" className="font-medium text-[#87f9d3] underline underline-offset-4">Sydney</Link>
+            {" "}and{" "}
+            <Link href="/home-visit-physiotherapy-newcastle" className="font-medium text-[#87f9d3] underline underline-offset-4">Newcastle &amp; Central Coast</Link>
+          </p>
+          <p className="mt-3 hidden text-sm text-[#c9d6d1] sm:block">
             Or call{" "}
             <a href={site.phoneHref} className="font-medium text-[#87f9d3] underline underline-offset-4">
               {site.phone}

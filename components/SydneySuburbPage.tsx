@@ -9,11 +9,11 @@ import { site } from "@/lib/site";
 import { sydneySuburbs, type SydneySuburb } from "@/lib/sydneySuburbs";
 
 const services = [
-  { label: "Home visit physiotherapy", href: "/home-visit-physiotherapy-newcastle", icon: "home" },
+  { label: "Home visit physiotherapy in Sydney", href: "/home-visit-physiotherapy-sydney", icon: "home" },
   { label: "NDIS physiotherapy in Sydney", href: "/ndis-physiotherapy-sydney", icon: "shield" },
-  { label: "Support at Home physiotherapy", href: "/support-at-home-physiotherapy-newcastle", icon: "heart" },
-  { label: "Falls prevention", href: "/falls-prevention-physiotherapy-newcastle", icon: "balance" },
-  { label: "Aged care & retirement living", href: "/aged-care-physiotherapy-newcastle", icon: "user" },
+  { label: "Support at Home physiotherapy in Sydney", href: "/support-at-home-physiotherapy-sydney", icon: "heart" },
+  { label: "Aged care & retirement living in Sydney", href: "/aged-care-physiotherapy-sydney", icon: "user" },
+  { label: "Knee & hip replacement rehab in Sydney", href: "/joint-replacement-rehabilitation-sydney", icon: "balance" },
   { label: "Persistent pain care", href: "/chronic-pain-management", icon: "pulse" },
 ] as const;
 
@@ -181,7 +181,7 @@ export default function SydneySuburbPage({ s }: { s: SydneySuburb }) {
                 <div className="card border-clay-200 bg-clay-50">
                   <p className="text-sm font-semibold text-navy-900">FREE phone consultation for new Sydney clients</p>
                   <p className="mt-2 text-xs leading-relaxed text-navy-600">
-                    Until 31 December 2026. Phone consultations only; not a substitute for a full
+                    Until 31 March 2027. Phone consultations only; not a substitute for a full
                     assessment; subject to availability.
                   </p>
                 </div>

@@ -123,7 +123,7 @@ export const locationsNav: NavLink[] = [
   { label: "Parramatta Clinic", href: "/physiotherapy-parramatta" },
   { label: "Blacktown Clinic", href: "/physiotherapy-blacktown" },
   { label: "Home Visits – Newcastle & Central Coast", href: "/home-visit-physiotherapy-newcastle" },
-  { label: "Home Visits – Sydney", href: "/physiotherapy-sydney" },
+  { label: "Home Visits – Sydney", href: "/home-visit-physiotherapy-sydney" },
   { label: "All Locations", href: "/locations" },
 ];
 

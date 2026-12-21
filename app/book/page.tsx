@@ -70,7 +70,7 @@ export default function BookPage() {
             </p>
             <OfferWindow>
               <p className="mt-3 rounded-lg bg-clay-50 px-3 py-2 text-xs text-navy-700">
-                FREE phone consultation for new Sydney clients until 31 December 2026. Phone consultations only; subject to availability.
+                FREE phone consultation for new Sydney clients until 31 March 2027. Phone consultations only; subject to availability.
               </p>
             </OfferWindow>
             <a href={site.phoneHref} className="btn-primary mt-5 w-full"><Icon name="phone" className="h-4 w-4" /> Call {site.phone}</a>

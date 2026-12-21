@@ -59,7 +59,7 @@ const services: { icon: IconName; label: string }[] = [
 const faqs = [
   { q: "Do you have clinics in Sydney?", a: "Yes. As well as home visits, we consult inside Yagoona Family HealthCare (457 Hume Highway, Yagoona), Parramatta Medical and Dental Centre (144 Marsden Street, Parramatta) and Lourdes Medical and Dental Centre (81-83 Richmond Road, Blacktown). Book by calling the clinic's reception." },
   { q: "Which Sydney suburbs do you visit?", a: "We visit homes, retirement communities and residential aged care around Sydney Olympic Park, the Inner West and surrounding suburbs — including Homebush, Homebush West, Lidcombe, Auburn, Strathfield, Concord, Rhodes, Wentworth Point and Newington. If you are unsure whether we visit your suburb, contact our team and we can confirm availability." },
-  { q: "Is there a free phone consultation?", a: "Yes. New Sydney clients can speak with our team for a free, no-obligation phone consultation to discuss service suitability, funding options and availability, until 31 December 2026. The phone consultation is not a substitute for a full physiotherapy assessment or treatment session, and appointments remain subject to availability." },
+  { q: "Is there a free phone consultation?", a: "Yes. New Sydney clients can speak with our team for a free, no-obligation phone consultation to discuss service suitability, funding options and availability, until 31 March 2027. The phone consultation is not a substitute for a full physiotherapy assessment or treatment session, and appointments remain subject to availability." },
   { q: "What funding do you work with?", a: "We work with NDIS participants (agency, plan and self-managed), Support at Home clients (the program that replaced Home Care Packages on 1 November 2025), Medicare GPCCMP, DVA and WorkCover patients, privately funded clients, and people needing rehabilitation after hospital discharge." },
   { q: "Do I need a referral?", a: "Not for private physiotherapy — you can contact us directly. A referral may be needed for certain funding pathways, which we can talk through during your free phone consultation." },
 ];
@@ -104,7 +104,7 @@ export default function SydneyPage() {
                   <p className="mt-2 text-lg font-semibold text-clay-600">FREE Phone Consultation for New Sydney Clients</p>
                   <p className="prose-navy mt-3">
                     Fletcher Physiotherapy provides mobile physiotherapy home visits in Sydney. New Sydney clients
-                    can speak with our team for a FREE phone consultation until 31 December 2026.
+                    can speak with our team for a FREE phone consultation until 31 March 2027.
                   </p>
                   <div className="mt-4 flex flex-col gap-3 sm:flex-row">
                     <a href={site.phoneHref} className="btn-primary">
@@ -114,7 +114,7 @@ export default function SydneyPage() {
                   </div>
                   <p className="mt-4 text-xs leading-relaxed text-navy-500">
                     Offer for new Sydney clients. Applies to phone consultations only, until
-                    31 December 2026. The phone consultation is to discuss service suitability, funding and
+                    31 March 2027. The phone consultation is to discuss service suitability, funding and
                     booking — it is not a substitute for a full physiotherapy assessment or treatment session.
                     Appointments are subject to availability.
                   </p>
