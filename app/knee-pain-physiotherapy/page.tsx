@@ -3,8 +3,8 @@ import LandingPage from "@/components/LandingPage";
 import { landingPages } from "@/lib/landing";
 
 const c = landingPages["knee-pain-physiotherapy"];
-const title = "Knee Pain Physio | Arthritis, Injury & Rehab";
-const description = "Physiotherapy for knee pain, knee osteoarthritis, kneecap pain and ligament injuries in Jesmond, Yagoona, Parramatta and Blacktown, or at home.";
+const title = "Knee Pain Treatment | Physio for Arthritis & Injury";
+const description = "Knee pain treatment with a physio for arthritis, kneecap pain and ligament injuries. Clinics in Jesmond, Yagoona, Parramatta and Blacktown, or at home.";
 
 export const metadata: Metadata = {
   title: { absolute: `${title} | Fletcher` },

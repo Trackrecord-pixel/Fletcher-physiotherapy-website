@@ -25,8 +25,8 @@ export const posts: BlogPost[] = [
   {
     slug: "gp-care-plan-physiotherapy-at-home",
     title: "Using a GP Chronic Condition Management Plan for Physiotherapy at Home",
-    seoTitle: "GP Care Plan Physio: How the 5 Medicare Visits Work (2026)",
-    description: "Up to 5 Medicare-subsidised allied health visits a year under a GP care plan (GPCCMP): who is eligible, how referrals work, bulk billing and home visits.",
+    seoTitle: "GP Care Plan for Physio: How the 5 Medicare Visits Work",
+    description: "Yes, a GP care plan (GPCCMP) can cover physio: up to 5 Medicare-subsidised allied health visits a year. Who is eligible, referrals, bulk billing and home visits.",
     date: "2026-11-19",
     readMins: 6,
     excerpt: "A GP Chronic Condition Management Plan can help pay for up to 5 allied health services a year, including physiotherapy at home. Here's how it works in 2026.",
