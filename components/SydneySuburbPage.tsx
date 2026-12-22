@@ -116,7 +116,7 @@ export default function SydneySuburbPage({ s }: { s: SydneySuburb }) {
                 Packages), people with a GP Chronic Condition Management Plan (GPCCMP), DVA card holders, WorkCover claims and private clients.
                 Read more about{" "}
                 <Link href="/ndis-physiotherapy-sydney" className="font-semibold underline">NDIS physiotherapy in Sydney</Link> and{" "}
-                <Link href="/support-at-home-physiotherapy-newcastle" className="font-semibold underline">Support at Home physiotherapy</Link>.
+                <Link href="/support-at-home-physiotherapy-sydney" className="font-semibold underline">Support at Home physiotherapy in Sydney</Link>.
               </p>
             </div>
 
