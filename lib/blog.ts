@@ -23,6 +23,816 @@ export type BlogPost = {
 
 export const posts: BlogPost[] = [
   {
+    "slug": "physiotherapy-for-multiple-sclerosis-ms",
+    "title": "Physiotherapy for Multiple Sclerosis (MS): Fatigue, Heat and Staying Active",
+    "seoTitle": "Physiotherapy for MS: Fatigue, Heat, Balance and Home Visits",
+    "description": "How physiotherapy supports people with multiple sclerosis (MS): pacing fatigue, exercising with heat sensitivity, balance, walking and NDIS funding.",
+    "date": "2026-12-29",
+    "readMins": 7,
+    "excerpt": "MS can change from day to day. Here's how a physiotherapist helps with fatigue, heat sensitivity, balance and walking, and how NDIS funding works.",
+    "updated": "2026-12-29",
+    "faqs": [
+      {
+        "q": "Is exercise safe with MS?",
+        "a": "MS Australia recommends following the Physical Activity Guidelines and building up slowly, balancing exercise with rest and keeping cool. A physiotherapist can set a level that suits you and adjust it on harder days."
+      },
+      {
+        "q": "Why do my symptoms get worse in the heat?",
+        "a": "Many people with MS are sensitive to heat. MS Australia explains that a heat-related flare of symptoms is temporary and reversible. Exercising in a cool space, in the cooler part of the day, with rest breaks can help."
+      },
+      {
+        "q": "Can I have physiotherapy at home?",
+        "a": "Yes. Fletcher Physiotherapy visits homes across Sydney, Newcastle, Lake Macquarie and the Central Coast, including apartments, retirement villages and supported accommodation."
+      },
+      {
+        "q": "How is physiotherapy funded?",
+        "a": "If you apply before 65 and your disability is permanent and significantly affects daily life, you may be eligible for the NDIS. Older Australians can use Support at Home. A GP care plan, DVA or private health insurance may also help. We can talk through your options."
+      }
+    ],
+    "sources": [
+      {
+        "label": "MS Australia: Exercise and MS",
+        "url": "https://www.msaustralia.org.au/news/exercise-and-ms/"
+      },
+      {
+        "label": "MS Australia: Heat sensitivity",
+        "url": "https://msaustralia.org.au/symptom/heat-sensitivity"
+      },
+      {
+        "label": "NDIS: Eligibility requirements",
+        "url": "https://www.ndis.gov.au/participants/applying/eligibility-requirements"
+      }
+    ],
+    "cta": {
+      "title": "Physiotherapy at home for MS",
+      "text": "We visit homes across Sydney, Newcastle, Lake Macquarie and the Central Coast. Registered NDIS provider. Call 0404 791 756 to talk it through.",
+      "href": "/home-visits",
+      "label": "Book a Home Visit"
+    },
+    "relatedLinks": [
+      {
+        "label": "NDIS physiotherapy in Sydney",
+        "href": "/ndis-physiotherapy-sydney"
+      },
+      {
+        "label": "NDIS physiotherapy in Newcastle",
+        "href": "/ndis-physiotherapy-newcastle"
+      },
+      {
+        "label": "Home visit physiotherapy in Sydney",
+        "href": "/home-visit-physiotherapy-sydney"
+      },
+      {
+        "label": "Home visit physiotherapy in Newcastle",
+        "href": "/home-visit-physiotherapy-newcastle"
+      },
+      {
+        "label": "Falls prevention and balance",
+        "href": "/falls-prevention-physiotherapy-newcastle"
+      },
+      {
+        "label": "Choosing the right walking aid",
+        "href": "/blog/choosing-the-right-walking-aid"
+      }
+    ],
+    "sections": [
+      {
+        "h2": "MS and movement",
+        "body": [
+          "Multiple sclerosis (MS) affects the brain and spinal cord. Symptoms differ a lot from person to person and can change from day to day: fatigue, weakness, stiffness, balance problems, numbness and changes in walking are common.",
+          "Physiotherapy doesn't treat the MS itself. It helps you keep moving, manage symptoms and stay as independent and active as you can, alongside your neurologist and MS nurse."
+        ]
+      },
+      {
+        "h2": "Exercise that fits your energy",
+        "body": [
+          "MS Australia recommends following the Physical Activity Guidelines, building up slowly and balancing exercise with rest. A physiotherapist can help you find the right starting point and build from there. A program might include:"
+        ],
+        "list": [
+          "Strength exercises for legs, hips and trunk",
+          "Stretching for stiff or tight muscles",
+          "Balance practice in a safe setting",
+          "Walking practice, inside and outside the home",
+          "Light aerobic exercise such as a stationary bike",
+          "Shorter, more frequent sessions on low-energy days"
+        ]
+      },
+      {
+        "h2": "Fatigue and heat",
+        "body": [
+          "Fatigue is one of the most common MS symptoms. We'll help you pace your day, plan rest and save energy for what matters to you.",
+          "Heat often makes symptoms worse for a while. MS Australia notes these heat-related flares are temporary and reversible. Exercising in a cool room, early or late in the day, with water and rest breaks, can make sessions more comfortable."
+        ]
+      },
+      {
+        "h2": "Balance, walking and falls",
+        "body": [
+          "MS can affect balance, sensation in the feet and leg strength, which can make falls more likely. We can assess your walking and balance, work on the specific things that make you unsteady, and check your home for hazards.",
+          "If you need a walking aid or an ankle-foot orthosis, we can help you choose and use the right one."
+        ]
+      },
+      {
+        "h2": "Stiffness and spasm",
+        "body": [
+          "Spasticity, or muscle stiffness and spasms, is common in MS. Regular stretching, positioning and movement can make it more manageable. Let your doctor know if spasms are getting worse, as medication may also help."
+        ]
+      },
+      {
+        "h2": "Why physiotherapy at home helps with MS",
+        "body": [
+          "Travel and waiting rooms use energy you could spend on the session. At home we work on the things you actually do: your own chair, bed, bathroom, steps and car.",
+          "Family members and support workers can join in, learn safe ways to help and ask questions, and the plan can change in the place it's used."
+        ]
+      },
+      {
+        "h2": "How physiotherapy is funded",
+        "body": [
+          "There are several ways to fund physiotherapy:"
+        ],
+        "list": [
+          "NDIS, if you apply before turning 65 and your disability is permanent and significantly affects daily life. Fletcher Physiotherapy is a registered NDIS provider (NDIS0023718).",
+          "Support at Home, for older Australians assessed through My Aged Care.",
+          "A GP Chronic Condition Management Plan, which can help with up to 5 Medicare-subsidised allied health visits a year.",
+          "DVA for Veteran Card holders, private health insurance, or private payment."
+        ]
+      },
+      {
+        "h2": "Getting started",
+        "body": [
+          "You don't need a referral to book privately. If you're using the NDIS, Support at Home or a GP care plan, your support coordinator, care partner or GP can refer you, or call us and we'll help you work out the next step.",
+          "We visit homes across Sydney, Newcastle, Lake Macquarie and the Central Coast. Call Fletcher Physiotherapy on 0404 791 756."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "physiotherapy-after-acquired-brain-injury",
+    "title": "Physiotherapy After an Acquired Brain Injury (ABI): Rehab at Home",
+    "seoTitle": "Physiotherapy After a Brain Injury (ABI): Rehab at Home",
+    "description": "How physiotherapy helps after an acquired brain injury (ABI): balance, walking, strength, fatigue and falls, plus NDIS, icare and CTP funding options in NSW.",
+    "date": "2026-12-29",
+    "readMins": 7,
+    "excerpt": "An acquired brain injury can change movement, balance and energy. Here's how physiotherapy at home supports rehab, and how NDIS, icare and CTP funding work.",
+    "updated": "2026-12-29",
+    "faqs": [
+      {
+        "q": "How long does rehab take after a brain injury?",
+        "a": "Every brain injury is different, and so is recovery. Your rehab team will set goals with you and review them regularly. Physiotherapy at home often continues after hospital or inpatient rehab finishes."
+      },
+      {
+        "q": "Is physiotherapy covered after a car accident?",
+        "a": "In NSW, people injured in motor accidents may be covered through CTP insurance, and people with severe injuries may be covered by icare Lifetime Care. Check with your insurer or case manager. We work with case managers and send reports as needed."
+      },
+      {
+        "q": "Can I have physiotherapy at home?",
+        "a": "Yes. Fletcher Physiotherapy visits homes across Sydney, Newcastle, Lake Macquarie and the Central Coast, including apartments, retirement villages and supported accommodation."
+      },
+      {
+        "q": "How is physiotherapy funded?",
+        "a": "If you apply before 65 and your disability is permanent and significantly affects daily life, you may be eligible for the NDIS. Older Australians can use Support at Home. A GP care plan, DVA or private health insurance may also help. We can talk through your options."
+      }
+    ],
+    "sources": [
+      {
+        "label": "WA Health: Acquired Brain Injury Rehabilitation Service (physiotherapy)",
+        "url": "https://www.nmahs.health.wa.gov.au/Hospitals-and-Services/Public-Health/Head-Injury/Health-Professionals"
+      },
+      {
+        "label": "icare NSW",
+        "url": "https://www.icare.nsw.gov.au/"
+      },
+      {
+        "label": "NDIS: Eligibility requirements",
+        "url": "https://www.ndis.gov.au/participants/applying/eligibility-requirements"
+      }
+    ],
+    "cta": {
+      "title": "Physiotherapy at home for brain injury",
+      "text": "We visit homes across Sydney, Newcastle, Lake Macquarie and the Central Coast. Registered NDIS provider. Call 0404 791 756 to talk it through.",
+      "href": "/home-visits",
+      "label": "Book a Home Visit"
+    },
+    "relatedLinks": [
+      {
+        "label": "NDIS physiotherapy in Sydney",
+        "href": "/ndis-physiotherapy-sydney"
+      },
+      {
+        "label": "NDIS physiotherapy in Newcastle",
+        "href": "/ndis-physiotherapy-newcastle"
+      },
+      {
+        "label": "Home visit physiotherapy in Sydney",
+        "href": "/home-visit-physiotherapy-sydney"
+      },
+      {
+        "label": "Home visit physiotherapy in Newcastle",
+        "href": "/home-visit-physiotherapy-newcastle"
+      },
+      {
+        "label": "Falls prevention and balance",
+        "href": "/falls-prevention-physiotherapy-newcastle"
+      },
+      {
+        "label": "Choosing the right walking aid",
+        "href": "/blog/choosing-the-right-walking-aid"
+      }
+    ],
+    "sections": [
+      {
+        "h2": "What an acquired brain injury is",
+        "body": [
+          "An acquired brain injury (ABI) is damage to the brain that happens after birth, for example from a fall, a car accident, a lack of oxygen, an infection or a tumour. Stroke is also a type of ABI.",
+          "An ABI can affect movement, balance, coordination, strength and energy, as well as memory, thinking and behaviour. Physiotherapy focuses on the physical side, working with your occupational therapist, speech pathologist, neuropsychologist and case manager."
+        ]
+      },
+      {
+        "h2": "What physiotherapy works on",
+        "body": [
+          "After an ABI, physiotherapy usually assesses mobility, balance, fatigue, falls risk and exercise tolerance, then builds a program around your goals. That can include:"
+        ],
+        "list": [
+          "Balance and walking practice",
+          "Strength and coordination exercises",
+          "Getting in and out of bed, chairs, the shower and the car",
+          "Stairs and outdoor walking",
+          "Gradually building fitness and stamina",
+          "Exercises a family member or support worker can help with"
+        ]
+      },
+      {
+        "h2": "Fatigue after brain injury",
+        "body": [
+          "Fatigue is very common after an ABI and can make everything harder. We'll plan short, focused sessions with rest, and help you spread activity across the day rather than doing it all at once."
+        ]
+      },
+      {
+        "h2": "Falls and safety at home",
+        "body": [
+          "Balance, vision and attention changes can all add to falls risk. We check how you move around your home, suggest changes or equipment, and practise what to do if you do fall."
+        ]
+      },
+      {
+        "h2": "Why physiotherapy at home helps with a brain injury",
+        "body": [
+          "Travel and waiting rooms use energy you could spend on the session. At home we work on the things you actually do: your own chair, bed, bathroom, steps and car.",
+          "Family members and support workers can join in, learn safe ways to help and ask questions, and the plan can change in the place it's used."
+        ]
+      },
+      {
+        "h2": "How physiotherapy is funded",
+        "body": [
+          "There are several ways to fund physiotherapy:"
+        ],
+        "list": [
+          "In NSW, CTP insurance or icare Lifetime Care if the injury happened in a motor accident, or workers compensation if it happened at work.",
+          "NDIS, if you apply before turning 65 and your disability is permanent and significantly affects daily life. Fletcher Physiotherapy is a registered NDIS provider (NDIS0023718).",
+          "Support at Home, for older Australians assessed through My Aged Care.",
+          "A GP Chronic Condition Management Plan, which can help with up to 5 Medicare-subsidised allied health visits a year.",
+          "DVA for Veteran Card holders, private health insurance, or private payment."
+        ]
+      },
+      {
+        "h2": "Getting started",
+        "body": [
+          "You don't need a referral to book privately. If you're using the NDIS, Support at Home or a GP care plan, your support coordinator, care partner or GP can refer you, or call us and we'll help you work out the next step.",
+          "We visit homes across Sydney, Newcastle, Lake Macquarie and the Central Coast. Call Fletcher Physiotherapy on 0404 791 756."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "physiotherapy-after-spinal-cord-injury",
+    "title": "Physiotherapy After a Spinal Cord Injury (SCI): Shoulders, Transfers and Fitness",
+    "seoTitle": "Physiotherapy After Spinal Cord Injury: Shoulders and Transfers",
+    "description": "How physiotherapy supports people with a spinal cord injury (SCI): protecting shoulders, safe transfers, fitness, wheelchair set-up, and NDIS or icare funding.",
+    "date": "2026-12-29",
+    "readMins": 7,
+    "excerpt": "Life after a spinal cord injury puts a lot of load on the shoulders. Here's how physiotherapy at home helps with shoulders, transfers, fitness and equipment.",
+    "updated": "2026-12-29",
+    "faqs": [
+      {
+        "q": "Why do my shoulders hurt from using a wheelchair?",
+        "a": "Pushing a manual wheelchair and doing transfers put a lot of repeated load through the shoulders, and shoulder pain is common in wheelchair users. Research supports active exercise to reduce pain and improve shoulder function. Wheelchair set-up and transfer technique matter too."
+      },
+      {
+        "q": "Do I need a referral?",
+        "a": "No, you can book privately. If you're with the NDIS, icare or another insurer, your support coordinator or case manager can arrange the referral."
+      },
+      {
+        "q": "Can I have physiotherapy at home?",
+        "a": "Yes. Fletcher Physiotherapy visits homes across Sydney, Newcastle, Lake Macquarie and the Central Coast, including apartments, retirement villages and supported accommodation."
+      },
+      {
+        "q": "How is physiotherapy funded?",
+        "a": "If you apply before 65 and your disability is permanent and significantly affects daily life, you may be eligible for the NDIS. Older Australians can use Support at Home. A GP care plan, DVA or private health insurance may also help. We can talk through your options."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Royal National Orthopaedic Hospital: Looking after your shoulders following spinal cord injury",
+        "url": "https://www.rnoh.nhs.uk/patients-and-visitors/patient-information-guides/looking-after-your-shoulders-following-spinal-cord-injury-sci-patients-guide"
+      },
+      {
+        "label": "icare NSW",
+        "url": "https://www.icare.nsw.gov.au/"
+      },
+      {
+        "label": "NDIS: Eligibility requirements",
+        "url": "https://www.ndis.gov.au/participants/applying/eligibility-requirements"
+      }
+    ],
+    "cta": {
+      "title": "Physiotherapy at home for spinal cord injury",
+      "text": "We visit homes across Sydney, Newcastle, Lake Macquarie and the Central Coast. Registered NDIS provider. Call 0404 791 756 to talk it through.",
+      "href": "/home-visits",
+      "label": "Book a Home Visit"
+    },
+    "relatedLinks": [
+      {
+        "label": "NDIS physiotherapy in Sydney",
+        "href": "/ndis-physiotherapy-sydney"
+      },
+      {
+        "label": "NDIS physiotherapy in Newcastle",
+        "href": "/ndis-physiotherapy-newcastle"
+      },
+      {
+        "label": "Home visit physiotherapy in Sydney",
+        "href": "/home-visit-physiotherapy-sydney"
+      },
+      {
+        "label": "Home visit physiotherapy in Newcastle",
+        "href": "/home-visit-physiotherapy-newcastle"
+      },
+      {
+        "label": "Falls prevention and balance",
+        "href": "/falls-prevention-physiotherapy-newcastle"
+      },
+      {
+        "label": "Choosing the right walking aid",
+        "href": "/blog/choosing-the-right-walking-aid"
+      }
+    ],
+    "sections": [
+      {
+        "h2": "Life after a spinal cord injury",
+        "body": [
+          "A spinal cord injury (SCI) affects movement and sensation below the level of the injury. What that means day to day depends on where the injury is and whether it's complete or incomplete.",
+          "Once inpatient rehab finishes, physiotherapy at home helps keep you strong, fit and moving safely, and helps prevent problems that build up over time."
+        ]
+      },
+      {
+        "h2": "Looking after your shoulders",
+        "body": [
+          "If you use a manual wheelchair, your shoulders do work that legs usually do: pushing, transfers and reaching. Shoulder pain is common as a result. Research supports active exercise to reduce shoulder pain and improve function in wheelchair users. A program usually includes:"
+        ],
+        "list": [
+          "Strengthening for the rotator cuff and shoulder blade muscles",
+          "Stretching the front of the chest and shoulders",
+          "Reviewing transfer technique to reduce strain",
+          "Checking wheelchair set-up and posture with your OT or seating team",
+          "Planning rest and lighter days when the shoulders are sore"
+        ]
+      },
+      {
+        "h2": "Transfers and daily movement",
+        "body": [
+          "We practise the transfers you do most, such as bed, car, toilet and shower, and look at safer ways to do them, including with a carer or equipment."
+        ]
+      },
+      {
+        "h2": "Fitness and health",
+        "body": [
+          "Staying active matters for heart health, weight, mood and independence. We can set up arm-based fitness, standing programs where suitable, and exercises you can do at home safely."
+        ]
+      },
+      {
+        "h2": "Stiffness and spasm",
+        "body": [
+          "Muscle stiffness and spasms are common after SCI. Regular stretching and positioning can help keep joints moving and make care and transfers easier. Talk to your doctor if spasms change or get worse."
+        ]
+      },
+      {
+        "h2": "Why physiotherapy at home helps with a spinal cord injury",
+        "body": [
+          "Travel and waiting rooms use energy you could spend on the session. At home we work on the things you actually do: your own chair, bed, bathroom, steps and car.",
+          "Family members and support workers can join in, learn safe ways to help and ask questions, and the plan can change in the place it's used."
+        ]
+      },
+      {
+        "h2": "How physiotherapy is funded",
+        "body": [
+          "There are several ways to fund physiotherapy:"
+        ],
+        "list": [
+          "In NSW, icare Lifetime Care if the injury happened in a motor accident, icare Workers Care or workers compensation if it happened at work.",
+          "NDIS, if you apply before turning 65 and your disability is permanent and significantly affects daily life. Fletcher Physiotherapy is a registered NDIS provider (NDIS0023718).",
+          "Support at Home, for older Australians assessed through My Aged Care.",
+          "A GP Chronic Condition Management Plan, which can help with up to 5 Medicare-subsidised allied health visits a year.",
+          "DVA for Veteran Card holders, private health insurance, or private payment."
+        ]
+      },
+      {
+        "h2": "Getting started",
+        "body": [
+          "You don't need a referral to book privately. If you're using the NDIS, Support at Home or a GP care plan, your support coordinator, care partner or GP can refer you, or call us and we'll help you work out the next step.",
+          "We visit homes across Sydney, Newcastle, Lake Macquarie and the Central Coast. Call Fletcher Physiotherapy on 0404 791 756."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "physiotherapy-for-adults-with-cerebral-palsy",
+    "title": "Physiotherapy for Adults with Cerebral Palsy: Pain, Fatigue and Staying Mobile",
+    "seoTitle": "Physiotherapy for Adults with Cerebral Palsy: Pain and Mobility",
+    "description": "How physiotherapy supports adults with cerebral palsy (CP): pain, stiffness, fatigue, walking changes with age, falls and NDIS funding. Home visits available.",
+    "date": "2026-12-29",
+    "readMins": 7,
+    "excerpt": "Cerebral palsy doesn't get worse, but bodies change with age. Here's how physiotherapy helps adults with CP manage pain, stiffness, fatigue and walking.",
+    "updated": "2026-12-29",
+    "faqs": [
+      {
+        "q": "Does cerebral palsy get worse with age?",
+        "a": "The brain injury that causes CP doesn't change. But many adults with CP notice more pain, stiffness, fatigue and changes in walking as they get older. Physiotherapy can help manage these changes."
+      },
+      {
+        "q": "I haven't had physio since I was a child. Is it worth starting again?",
+        "a": "Yes, many adults with CP haven't seen a physiotherapist in years. A fresh assessment can look at what's changed and what matters to you now, such as pain, walking distance or getting around the home."
+      },
+      {
+        "q": "Can I have physiotherapy at home?",
+        "a": "Yes. Fletcher Physiotherapy visits homes across Sydney, Newcastle, Lake Macquarie and the Central Coast, including apartments, retirement villages and supported accommodation."
+      },
+      {
+        "q": "How is physiotherapy funded?",
+        "a": "If you apply before 65 and your disability is permanent and significantly affects daily life, you may be eligible for the NDIS. Older Australians can use Support at Home. A GP care plan, DVA or private health insurance may also help. We can talk through your options."
+      }
+    ],
+    "sources": [
+      {
+        "label": "UCLH: Ageing with cerebral palsy",
+        "url": "https://uclh.nhs.uk/patients-and-visitors/patient-information-pages/ageing-cerebral-palsy"
+      },
+      {
+        "label": "NDIS: Eligibility requirements",
+        "url": "https://www.ndis.gov.au/participants/applying/eligibility-requirements"
+      }
+    ],
+    "cta": {
+      "title": "Physiotherapy at home for adults with cerebral palsy",
+      "text": "We visit homes across Sydney, Newcastle, Lake Macquarie and the Central Coast. Registered NDIS provider. Call 0404 791 756 to talk it through.",
+      "href": "/home-visits",
+      "label": "Book a Home Visit"
+    },
+    "relatedLinks": [
+      {
+        "label": "NDIS physiotherapy in Sydney",
+        "href": "/ndis-physiotherapy-sydney"
+      },
+      {
+        "label": "NDIS physiotherapy in Newcastle",
+        "href": "/ndis-physiotherapy-newcastle"
+      },
+      {
+        "label": "Home visit physiotherapy in Sydney",
+        "href": "/home-visit-physiotherapy-sydney"
+      },
+      {
+        "label": "Home visit physiotherapy in Newcastle",
+        "href": "/home-visit-physiotherapy-newcastle"
+      },
+      {
+        "label": "Falls prevention and balance",
+        "href": "/falls-prevention-physiotherapy-newcastle"
+      },
+      {
+        "label": "Choosing the right walking aid",
+        "href": "/blog/choosing-the-right-walking-aid"
+      }
+    ],
+    "sections": [
+      {
+        "h2": "Cerebral palsy in adulthood",
+        "body": [
+          "Cerebral palsy (CP) is caused by an injury to the developing brain, and that injury doesn't get worse. But living with CP puts extra demands on muscles and joints, and many adults notice more pain, stiffness, fatigue and changes in walking as they age.",
+          "A lot of CP services focus on children, and many adults haven't seen a physiotherapist since school. It's never too late to start again."
+        ]
+      },
+      {
+        "h2": "Pain and stiffness",
+        "body": [
+          "Pain is common in adults with CP and can come from tight muscles, joint wear, posture or seating. Daniel Lee, who leads our team, is an APA Titled Pain Physiotherapist. We look at what's driving your pain and work on it with stretching, strengthening, positioning and pacing."
+        ]
+      },
+      {
+        "h2": "Fatigue and energy",
+        "body": [
+          "Moving with CP takes more energy than it does for most people, so fatigue builds up. We'll help you plan your day, use energy where it counts and keep up the activities you enjoy."
+        ]
+      },
+      {
+        "h2": "Walking, balance and falls",
+        "body": [
+          "Walking can change over the years. We can assess your walking and balance, work on strength, and help you decide whether a walking aid, orthotic or wheelchair for longer distances would make life easier."
+        ],
+        "list": [
+          "Strength exercises for legs and trunk",
+          "Stretching for tight muscles",
+          "Balance practice",
+          "Walking and stairs practice",
+          "Advice on walking aids, orthotics and seating"
+        ]
+      },
+      {
+        "h2": "Why physiotherapy at home helps with adults with cerebral palsy",
+        "body": [
+          "Travel and waiting rooms use energy you could spend on the session. At home we work on the things you actually do: your own chair, bed, bathroom, steps and car.",
+          "Family members and support workers can join in, learn safe ways to help and ask questions, and the plan can change in the place it's used."
+        ]
+      },
+      {
+        "h2": "How physiotherapy is funded",
+        "body": [
+          "There are several ways to fund physiotherapy:"
+        ],
+        "list": [
+          "NDIS, if you apply before turning 65 and your disability is permanent and significantly affects daily life. Fletcher Physiotherapy is a registered NDIS provider (NDIS0023718).",
+          "Support at Home, for older Australians assessed through My Aged Care.",
+          "A GP Chronic Condition Management Plan, which can help with up to 5 Medicare-subsidised allied health visits a year.",
+          "DVA for Veteran Card holders, private health insurance, or private payment."
+        ]
+      },
+      {
+        "h2": "Getting started",
+        "body": [
+          "You don't need a referral to book privately. If you're using the NDIS, Support at Home or a GP care plan, your support coordinator, care partner or GP can refer you, or call us and we'll help you work out the next step.",
+          "We visit homes across Sydney, Newcastle, Lake Macquarie and the Central Coast. Call Fletcher Physiotherapy on 0404 791 756."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "physiotherapy-for-muscular-dystrophy",
+    "title": "Physiotherapy for Muscular Dystrophy: Safe Exercise and Staying Mobile",
+    "seoTitle": "Physiotherapy for Muscular Dystrophy: Safe Exercise and Mobility",
+    "description": "How physiotherapy supports people with muscular dystrophy and other neuromuscular conditions: safe exercise, stretching, falls, equipment and NDIS funding.",
+    "date": "2026-12-29",
+    "readMins": 6,
+    "excerpt": "With muscular dystrophy, the right amount of exercise matters. Here's how physiotherapy helps you stay active without overdoing it, and how NDIS funding works.",
+    "updated": "2026-12-29",
+    "faqs": [
+      {
+        "q": "Can exercise damage my muscles?",
+        "a": "Some types of exercise, such as heavy lifting or lots of lengthening movements like deep squats, can strain vulnerable muscles. Muscular Dystrophy UK advises pacing yourself, starting small and avoiding long periods of inactivity. A physiotherapist can help you find the right balance for your condition."
+      },
+      {
+        "q": "Is the advice the same for every type of muscular dystrophy?",
+        "a": "No. Advice depends on your type of muscular dystrophy and how it affects you. Check with your neuromuscular doctor or physiotherapist before starting a new program."
+      },
+      {
+        "q": "Can I have physiotherapy at home?",
+        "a": "Yes. Fletcher Physiotherapy visits homes across Sydney, Newcastle, Lake Macquarie and the Central Coast, including apartments, retirement villages and supported accommodation."
+      },
+      {
+        "q": "How is physiotherapy funded?",
+        "a": "If you apply before 65 and your disability is permanent and significantly affects daily life, you may be eligible for the NDIS. Older Australians can use Support at Home. A GP care plan, DVA or private health insurance may also help. We can talk through your options."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Muscular Dystrophy UK: Adult exercise advice for people with muscle wasting conditions",
+        "url": "https://www.musculardystrophyuk.org/app/uploads/2024/04/Adult-Exercise-Advice-for-People-with-Muscle-Wasting-Conditions-Final-guide.pdf"
+      },
+      {
+        "label": "NDIS: Eligibility requirements",
+        "url": "https://www.ndis.gov.au/participants/applying/eligibility-requirements"
+      }
+    ],
+    "cta": {
+      "title": "Physiotherapy at home for muscular dystrophy",
+      "text": "We visit homes across Sydney, Newcastle, Lake Macquarie and the Central Coast. Registered NDIS provider. Call 0404 791 756 to talk it through.",
+      "href": "/home-visits",
+      "label": "Book a Home Visit"
+    },
+    "relatedLinks": [
+      {
+        "label": "NDIS physiotherapy in Sydney",
+        "href": "/ndis-physiotherapy-sydney"
+      },
+      {
+        "label": "NDIS physiotherapy in Newcastle",
+        "href": "/ndis-physiotherapy-newcastle"
+      },
+      {
+        "label": "Home visit physiotherapy in Sydney",
+        "href": "/home-visit-physiotherapy-sydney"
+      },
+      {
+        "label": "Home visit physiotherapy in Newcastle",
+        "href": "/home-visit-physiotherapy-newcastle"
+      },
+      {
+        "label": "Falls prevention and balance",
+        "href": "/falls-prevention-physiotherapy-newcastle"
+      },
+      {
+        "label": "Choosing the right walking aid",
+        "href": "/blog/choosing-the-right-walking-aid"
+      }
+    ],
+    "sections": [
+      {
+        "h2": "Muscular dystrophy and movement",
+        "body": [
+          "Muscular dystrophy is a group of genetic conditions that cause muscles to weaken over time. The type, the muscles affected and how quickly things change vary a lot between people.",
+          "Physiotherapy doesn't change the condition. It helps you stay as active, comfortable and independent as possible, and plan ahead as needs change."
+        ]
+      },
+      {
+        "h2": "The right amount of exercise",
+        "body": [
+          "Both too much and too little activity can cause problems. Muscular Dystrophy UK advises pacing yourself, starting with short sessions, avoiding heavy strength training and long periods of inactivity, and stopping if you notice pain, breathlessness or sore muscles. A physiotherapist can turn that into a plan for you:"
+        ],
+        "list": [
+          "Gentle, low-load strengthening",
+          "Regular stretching to keep joints moving",
+          "Low to moderate aerobic activity such as walking, cycling or water exercise, if suitable for your type",
+          "Plenty of rest between sessions",
+          "Adjusting the plan if you're sore or tired the next day"
+        ]
+      },
+      {
+        "h2": "Stretching and contractures",
+        "body": [
+          "Weak muscles can lead to tight joints, called contractures, especially at the ankles, knees and hips. Regular stretching, positioning and sometimes splints can help keep joints moving."
+        ]
+      },
+      {
+        "h2": "Falls and equipment",
+        "body": [
+          "We can assess your walking and balance, look at hazards at home, practise getting up safely, and help you plan walking aids, orthotics, a wheelchair or other equipment with your OT, ideally before they're urgently needed."
+        ]
+      },
+      {
+        "h2": "Why physiotherapy at home helps with muscular dystrophy",
+        "body": [
+          "Travel and waiting rooms use energy you could spend on the session. At home we work on the things you actually do: your own chair, bed, bathroom, steps and car.",
+          "Family members and support workers can join in, learn safe ways to help and ask questions, and the plan can change in the place it's used."
+        ]
+      },
+      {
+        "h2": "How physiotherapy is funded",
+        "body": [
+          "There are several ways to fund physiotherapy:"
+        ],
+        "list": [
+          "NDIS, if you apply before turning 65 and your disability is permanent and significantly affects daily life. Fletcher Physiotherapy is a registered NDIS provider (NDIS0023718).",
+          "Support at Home, for older Australians assessed through My Aged Care.",
+          "A GP Chronic Condition Management Plan, which can help with up to 5 Medicare-subsidised allied health visits a year.",
+          "DVA for Veteran Card holders, private health insurance, or private payment."
+        ]
+      },
+      {
+        "h2": "Getting started",
+        "body": [
+          "You don't need a referral to book privately. If you're using the NDIS, Support at Home or a GP care plan, your support coordinator, care partner or GP can refer you, or call us and we'll help you work out the next step.",
+          "We visit homes across Sydney, Newcastle, Lake Macquarie and the Central Coast. Call Fletcher Physiotherapy on 0404 791 756."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "physiotherapy-for-huntingtons-disease",
+    "title": "Physiotherapy for Huntington's Disease: Balance, Falls and Staying Active",
+    "seoTitle": "Physiotherapy for Huntington's Disease: Balance, Falls and Home",
+    "description": "How physiotherapy supports people with Huntington's disease: safe exercise, balance, walking, falls and equipment, plus NDIS and Support at Home funding.",
+    "date": "2026-12-29",
+    "readMins": 6,
+    "excerpt": "Huntington's disease affects movement, balance and thinking. Here's how physiotherapy helps with exercise, walking and falls, and how funding works.",
+    "updated": "2026-12-29",
+    "faqs": [
+      {
+        "q": "Is exercise helpful in Huntington's disease?",
+        "a": "The Australian Physiotherapy Association notes that prescribing exercise is safe and feasible for people with Huntington's disease. A physiotherapist can tailor the program to each stage and to how you're feeling."
+      },
+      {
+        "q": "What equipment can help with falls?",
+        "a": "Depending on the stage, options can include a four-wheeled walker, a falls alarm or detection device, a reclining chair and changes around the home. We work with your OT to choose what fits."
+      },
+      {
+        "q": "Can I have physiotherapy at home?",
+        "a": "Yes. Fletcher Physiotherapy visits homes across Sydney, Newcastle, Lake Macquarie and the Central Coast, including apartments, retirement villages and supported accommodation."
+      },
+      {
+        "q": "How is physiotherapy funded?",
+        "a": "If you apply before 65 and your disability is permanent and significantly affects daily life, you may be eligible for the NDIS. Older Australians can use Support at Home. A GP care plan, DVA or private health insurance may also help. We can talk through your options."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Australian Physiotherapy Association: 5 facts about physiotherapy and Huntington's disease",
+        "url": "https://australian.physio/inmotion/5-facts-about-physiotherapy-and-huntingtons-disease"
+      },
+      {
+        "label": "NDIS: Eligibility requirements",
+        "url": "https://www.ndis.gov.au/participants/applying/eligibility-requirements"
+      }
+    ],
+    "cta": {
+      "title": "Physiotherapy at home for Huntington's disease",
+      "text": "We visit homes across Sydney, Newcastle, Lake Macquarie and the Central Coast. Registered NDIS provider. Call 0404 791 756 to talk it through.",
+      "href": "/home-visits",
+      "label": "Book a Home Visit"
+    },
+    "relatedLinks": [
+      {
+        "label": "NDIS physiotherapy in Sydney",
+        "href": "/ndis-physiotherapy-sydney"
+      },
+      {
+        "label": "NDIS physiotherapy in Newcastle",
+        "href": "/ndis-physiotherapy-newcastle"
+      },
+      {
+        "label": "Home visit physiotherapy in Sydney",
+        "href": "/home-visit-physiotherapy-sydney"
+      },
+      {
+        "label": "Home visit physiotherapy in Newcastle",
+        "href": "/home-visit-physiotherapy-newcastle"
+      },
+      {
+        "label": "Falls prevention and balance",
+        "href": "/falls-prevention-physiotherapy-newcastle"
+      },
+      {
+        "label": "Choosing the right walking aid",
+        "href": "/blog/choosing-the-right-walking-aid"
+      }
+    ],
+    "sections": [
+      {
+        "h2": "Huntington's disease and movement",
+        "body": [
+          "Huntington's disease (HD) is an inherited condition that affects movement, thinking and mood over time. Involuntary movements, balance problems and changes in walking are common, and they change as HD progresses.",
+          "Physiotherapy doesn't change the course of HD. It helps you stay active, move as safely as possible and plan ahead, working with your HD clinic, OT, speech pathologist and support team."
+        ]
+      },
+      {
+        "h2": "Exercise and staying active",
+        "body": [
+          "The Australian Physiotherapy Association notes that prescribing exercise is safe and feasible for people with HD. Programs are tailored to the stage and to the person, and might include:"
+        ],
+        "list": [
+          "Walking and aerobic exercise",
+          "Strength exercises for legs and trunk",
+          "Balance practice",
+          "Practising everyday tasks like getting up from a chair or bed",
+          "Simple routines that are easy to remember and repeat"
+        ]
+      },
+      {
+        "h2": "Balance and falls",
+        "body": [
+          "Falls are a common concern in HD. Physical symptoms, thinking changes and mood can all add to the risk, so a falls plan looks at the whole picture. We assess walking and balance, check the home, and work with the wider team on strategies and equipment."
+        ]
+      },
+      {
+        "h2": "Equipment and planning ahead",
+        "body": [
+          "As needs change, equipment can make a real difference: a four-wheeled walker, falls alarms, a supportive or reclining chair and home changes. Planning early makes the transition easier for you and your family."
+        ]
+      },
+      {
+        "h2": "Why physiotherapy at home helps with Huntington's disease",
+        "body": [
+          "Travel and waiting rooms use energy you could spend on the session. At home we work on the things you actually do: your own chair, bed, bathroom, steps and car.",
+          "Family members and support workers can join in, learn safe ways to help and ask questions, and the plan can change in the place it's used."
+        ]
+      },
+      {
+        "h2": "How physiotherapy is funded",
+        "body": [
+          "There are several ways to fund physiotherapy:"
+        ],
+        "list": [
+          "NDIS, if you apply before turning 65 and your disability is permanent and significantly affects daily life. Fletcher Physiotherapy is a registered NDIS provider (NDIS0023718).",
+          "Support at Home, for older Australians assessed through My Aged Care.",
+          "A GP Chronic Condition Management Plan, which can help with up to 5 Medicare-subsidised allied health visits a year.",
+          "DVA for Veteran Card holders, private health insurance, or private payment."
+        ]
+      },
+      {
+        "h2": "Getting started",
+        "body": [
+          "You don't need a referral to book privately. If you're using the NDIS, Support at Home or a GP care plan, your support coordinator, care partner or GP can refer you, or call us and we'll help you work out the next step.",
+          "We visit homes across Sydney, Newcastle, Lake Macquarie and the Central Coast. Call Fletcher Physiotherapy on 0404 791 756."
+        ]
+      }
+    ]
+  },
+  {
     slug: "physiotherapy-for-motor-neurone-disease-mnd",
     title: "Physiotherapy for Motor Neurone Disease (MND): A Guide for Families",
     seoTitle: "Physiotherapy for MND: Exercise, Mobility and Support at Home",
