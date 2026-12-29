@@ -23,6 +23,117 @@ export type BlogPost = {
 
 export const posts: BlogPost[] = [
   {
+    slug: "physiotherapy-for-motor-neurone-disease-mnd",
+    title: "Physiotherapy for Motor Neurone Disease (MND): A Guide for Families",
+    seoTitle: "Physiotherapy for MND: Exercise, Mobility and Support at Home",
+    description: "How physiotherapy supports people living with motor neurone disease (MND): safe exercise, stiffness, cramps, falls, equipment, and NDIS or Support at Home funding.",
+    date: "2026-12-29",
+    readMins: 7,
+    excerpt: "MND changes how the body moves, often quickly. Here's how a physiotherapist can help with safe exercise, comfort, mobility and equipment, and how NDIS and Support at Home funding work.",
+    updated: "2026-12-29",
+    faqs: [
+      { q: "Is exercise safe with MND?", a: "Exercise should be planned and supervised by a health professional who knows about MND, usually a physiotherapist or an accredited exercise physiologist. MND Australia advises working within your limits and avoiding fatigue and muscle soreness. Your program is adjusted as your needs change." },
+      { q: "Can physiotherapy cure or reverse MND?", a: "No. Physiotherapy doesn't change the course of MND. It focuses on comfort, mobility, safety and staying as active and independent as possible, and it changes as your needs change." },
+      { q: "Can I have physiotherapy for MND at home?", a: "Yes. Fletcher Physiotherapy visits homes across Sydney, Newcastle, Lake Macquarie and the Central Coast. Seeing you at home means less tiring travel and lets us work on the transfers, steps and spaces you actually use." },
+      { q: "How is physiotherapy for MND funded?", a: "People diagnosed under 65 may be eligible for the NDIS, which has a priority access pathway for people with MND. Older Australians can access Support at Home, and the Australian Government has announced priority access to Support at Home for people with MND. A GP care plan, DVA or private health insurance may also help. We can talk through your options." },
+    ],
+    sources: [
+      { label: "MND Australia: Exercise and MND", url: "https://www.mndaustralia.org.au/info/living-with-mnd/exercise-and-mnd/" },
+      { label: "NDIS: Priority aged care support for Australians with MND", url: "https://www.ndis.gov.au/news/priority-aged-care-support-australians-mnd" },
+    ],
+    cta: {
+      title: "Physiotherapy at home for people living with MND",
+      text: "We visit homes across Sydney, Newcastle, Lake Macquarie and the Central Coast. Registered NDIS provider. Call 0404 791 756 to talk it through.",
+      href: "/home-visits",
+      label: "Book a Home Visit",
+    },
+    relatedLinks: [
+      { label: "Home visit physiotherapy in Sydney", href: "/home-visit-physiotherapy-sydney" },
+      { label: "Home visit physiotherapy in Newcastle", href: "/home-visit-physiotherapy-newcastle" },
+      { label: "NDIS physiotherapy in Sydney", href: "/ndis-physiotherapy-sydney" },
+      { label: "Support at Home physiotherapy in Sydney", href: "/support-at-home-physiotherapy-sydney" },
+      { label: "Falls prevention and balance", href: "/falls-prevention-physiotherapy-newcastle" },
+      { label: "Choosing the right walking aid", href: "/blog/choosing-the-right-walking-aid" },
+    ],
+    sections: [
+      {
+        h2: "What MND is, and why physiotherapy matters",
+        body: [
+          "Motor neurone disease (MND) affects the nerves that control muscles. Over time, muscles weaken, which changes how a person walks, moves, eats, speaks and breathes. MND is progressive, and it can change quickly.",
+          "There is no cure, and physiotherapy doesn't change the course of the disease. What physiotherapy can do is help you stay as comfortable, active and safe as possible, and adapt your program, equipment and home as your needs change.",
+          "Physiotherapy works best as part of a wider team: your neurologist or MND clinic, GP, occupational therapist, speech pathologist, dietitian and your state MND association.",
+        ],
+      },
+      {
+        h2: "Safe exercise and staying active",
+        body: [
+          "MND Australia says exercise can help people living with MND stay strong and mobile and keep doing daily activities for longer. It also notes that exercise doesn't strengthen muscles already weakened by MND, and that exercise should be supervised by a health professional who knows about MND, usually a physiotherapist or an accredited exercise physiologist.",
+          "A physiotherapist will build a plan around your energy, not against it. That usually means:",
+        ],
+        list: [
+          "Gentle strength work for muscles that are still working well",
+          "Stretching and range-of-movement exercises to reduce stiffness",
+          "Light aerobic activity, such as a stationary bike, at a low to moderate intensity",
+          "Balance practice where it's safe",
+          "Clear limits on how hard and how long, with rest built in",
+          "Active-assisted or passive movement, with a carer's help, when active movement becomes difficult",
+        ],
+      },
+      {
+        h2: "Fatigue: doing less, more often",
+        body: [
+          "Fatigue is common with MND, and pushing through it can leave you more tired for days. We'll help you plan short, regular sessions, pace daily tasks and save energy for the things that matter most to you.",
+          "If an exercise leaves you sore or exhausted the next day, tell us. It's a sign the plan needs adjusting, not that you need to try harder.",
+        ],
+      },
+      {
+        h2: "Stiffness, cramps and comfort",
+        body: [
+          "Weak muscles and reduced movement can lead to stiff joints, cramps and aches, especially in the shoulders, hands and ankles. Physiotherapy can help with gentle stretching, positioning in bed and in a chair, and supporting weak joints, for example with a shoulder support or an ankle brace.",
+          "Daniel Lee, who leads our team, is an APA Titled Pain Physiotherapist. Persistent pain and discomfort are a core part of what we help with.",
+        ],
+      },
+      {
+        h2: "Walking, falls and equipment",
+        body: [
+          "As leg or trunk muscles weaken, walking can become less steady and falls more likely. A physiotherapist can assess your walking and balance, suggest the right walking aid, practise safer ways to get up from a chair, bed or the floor, and look at hazards around your home.",
+          "Because MND can change quickly, it's worth planning equipment early, before it's urgently needed. We work with your occupational therapist on walking aids, wheelchairs, braces, rails and other supports, and on what to order next.",
+        ],
+      },
+      {
+        h2: "Breathing",
+        body: [
+          "MND can affect the muscles used for breathing and coughing. Breathing care is usually led by your MND clinic or a respiratory team. Let your care team know early about breathlessness, waking with headaches, poor sleep or a weak cough, and we'll make sure your exercise plan fits any breathing advice you've been given.",
+        ],
+      },
+      {
+        h2: "Why physiotherapy at home helps with MND",
+        body: [
+          "Getting to a clinic can take a lot of energy. A home visit saves that energy for the session itself, and lets us work on the real things: your own chair, bed, bathroom, steps and car.",
+          "Carers and family can join in, learn safe ways to help with moving and exercises, and ask questions. As needs change, we can adjust the plan in the place where it's used.",
+        ],
+      },
+      {
+        h2: "How physiotherapy for MND is funded",
+        body: ["There are several ways to fund physiotherapy for MND:"],
+        list: [
+          "NDIS, for people diagnosed before 65. The NDIS has a priority access pathway for people with MND. Fletcher Physiotherapy is a registered NDIS provider (NDIS0023718).",
+          "Support at Home, for older Australians. The Australian Government has announced priority access to Support at Home for people with MND.",
+          "A GP Chronic Condition Management Plan, which can help with up to 5 Medicare-subsidised allied health visits a year.",
+          "DVA for Veteran Card holders, private health insurance, or private payment.",
+        ],
+      },
+      {
+        h2: "Getting started",
+        body: [
+          "You don't need a referral to book privately. If you're using the NDIS, Support at Home or a GP care plan, your support coordinator, care partner or GP can refer you, or you can call us and we'll help you work out the next step.",
+          "Your state MND association can also help with information, equipment and support. In NSW, MND NSW can be reached through the MND Info Line on 1800 777 175.",
+          "To arrange a home visit in Sydney, Newcastle, Lake Macquarie or the Central Coast, call Fletcher Physiotherapy on 0404 791 756.",
+        ],
+      },
+    ],
+  },
+  {
     slug: "gp-care-plan-physiotherapy-at-home",
     title: "Using a GP Chronic Condition Management Plan for Physiotherapy at Home",
     seoTitle: "GP Care Plan for Physio: How the 5 Medicare Visits Work",
