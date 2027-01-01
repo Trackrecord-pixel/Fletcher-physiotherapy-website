@@ -2178,8 +2178,8 @@ export const posts: BlogPost[] = [
   {
     slug: "dva-physiotherapy-at-home",
     title: "DVA Physiotherapy at Home: A Guide for Veterans and Families",
-    seoTitle: "DVA Physio: Gold & White Card, Referrals & No-Gap Fees",
-    description: "How DVA-funded physiotherapy at home works: Gold and White Card coverage, GP referrals, the 12-session cycle, TPI exemptions and changes from 1 July 2027.",
+    seoTitle: "DVA Physio Fees 2027: Gold & White Card Cover, No Gap to Pay",
+    description: "Veteran Card holders pay no gap: providers accept the DVA fee in full. Gold and White Card physio cover, referrals, treatment cycles and home visits in 2027.",
     date: "2026-11-19",
     readMins: 6,
     excerpt: "Veteran Card holders can have physiotherapy at home. Here's what the Gold and White Cards cover, how referrals and treatment cycles work, and what changes in July 2027.",
@@ -3213,8 +3213,8 @@ export const posts: BlogPost[] = [
       { label: "Support at Home Physiotherapy Sydney", href: "/support-at-home-physiotherapy-sydney" },
     ],
     title: "Cane or Walker? How to Choose the Right Walking Aid",
-    description:
-      "Do you need a cane, walking frame or rollator? A physio's guide to choosing the right walking aid, who assesses you for one, correct height and safe use.",
+    seoTitle: "Cane, Walker or Rollator? How to Choose the Best Walking Aid",
+    description: "Cane, walker or rollator? A physio explains which walking aid suits your balance, how to set the right height, and who can assess you for one.",
     date: "2026-07-28",
     readMins: 6,
     excerpt:
@@ -3493,10 +3493,9 @@ export const posts: BlogPost[] = [
   },
   {
     slug: "physiotherapy-after-hospital-discharge",
-    seoTitle: "Choosing Rehab After Hospital Discharge: 3 Options Compared",
+    seoTitle: "Which Rehab After Hospital? Inpatient, Outpatient or at Home",
     title: "Rehab After Hospital Discharge: Your Options and How Home Physio Helps",
-    description:
-      "Inpatient rehab centre, outpatient or rehab at home? How to choose rehabilitation after leaving hospital, who can refer you, and how home physio fits in.",
+    description: "Which rehab is right after leaving hospital? Compare inpatient rehab centres, outpatient rehab and rehab at home, who can refer you, and how home physio helps.",
     date: "2026-04-10",
     readMins: 5,
     excerpt:
@@ -4100,10 +4099,9 @@ export const posts: BlogPost[] = [
   },
   {
     slug: "getting-up-safely-after-a-fall",
-    seoTitle: "How to Get Up From a Fall: Step-by-Step Guide for Seniors",
+    seoTitle: "Fallen and Can't Get Up? How to Get Up Safely, Step by Step",
     title: "How to Get Up From a Fall: A Safe Step-by-Step Guide for Seniors",
-    description:
-      "How to get up from a fall safely: a step-by-step guide for seniors, what to do if you can't get up, and how physio builds strength and confidence.",
+    description: "Fallen and can't get up? A step-by-step guide to getting up from the floor safely, what to do if you can't, and how physio builds strength and confidence.",
     date: "2025-11-28",
     readMins: 5,
     excerpt:
