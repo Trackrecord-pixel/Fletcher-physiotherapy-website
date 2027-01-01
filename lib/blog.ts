@@ -2661,10 +2661,10 @@ export const posts: BlogPost[] = [
       { label: "Physiotherapy Yagoona", href: "/physiotherapy-yagoona" },
       { label: "Physiotherapy Jesmond", href: "/physiotherapy-jesmond" },
     ],
-    seoTitle: "What Helps Neck Pain? A Physio's Guide to Relief",
+    seoTitle: "Physio for Neck Pain: What Helps and What to Expect",
     title: "What Helps Neck Pain? A Physiotherapist's Guide to Relief and Posture",
     description:
-      "What helps with neck pain? Simple, evidence-informed steps that ease most neck pain, when to get it checked, and how physiotherapy and posture habits help.",
+      "What does a physio do for neck pain? What helps, simple exercises and posture habits, when to get it checked, and where to see a physio in Sydney or Newcastle.",
     date: "2026-08-03",
     readMins: 5,
     excerpt:
