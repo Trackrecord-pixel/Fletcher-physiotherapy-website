@@ -13,9 +13,9 @@ import { sydneyClinics } from "@/lib/sydneyClinics";
 const telHref = (phone: string) => `tel:+61${phone.replace(/\D/g, "").replace(/^0/, "")}`;
 
 const path = "/ndis-physiotherapy-sydney";
-const title = "NDIS Physiotherapy Sydney | Registered NDIS Physiotherapist";
+const title = "NDIS Physiotherapy Sydney & Parramatta | Registered Provider";
 const description =
-  "NDIS physiotherapy in Sydney from a registered NDIS provider. At home or in our Parramatta, Yagoona and Blacktown clinics. Agency, plan and self-managed welcome.";
+  "Registered NDIS physiotherapy in Sydney: home visits, or our Parramatta, Blacktown and Yagoona clinics. Agency, plan and self-managed participants welcome.";
 
 export const metadata: Metadata = {
   title: { absolute: title },
