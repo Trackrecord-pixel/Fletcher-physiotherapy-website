@@ -3,10 +3,10 @@ import SydneySuburbPage from "@/components/SydneySuburbPage";
 import { sydneySuburbs } from "@/lib/sydneySuburbs";
 
 const s = sydneySuburbs.find((x) => x.slug === "physiotherapy-bankstown")!;
-const title = "Physio Bankstown | Home Visits";
+const title = "NDIS Physio Bankstown | Home Visits & Yagoona Clinic | Fletcher";
 
 export const metadata: Metadata = {
-  title,
+  title: { absolute: title },
   description: s.metaDescription,
   alternates: { canonical: "/physiotherapy-bankstown" },
   openGraph: {
