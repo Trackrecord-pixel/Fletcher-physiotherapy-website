@@ -2293,8 +2293,8 @@ export const posts: BlogPost[] = [
   {
     slug: "coming-home-from-hospital-western-sydney",
     title: "Coming Home From Hospital in Western Sydney: The First Two Weeks",
-    seoTitle: "Home From Hospital in Western Sydney: First 2 Weeks",
-    description: "A practical guide for families when an older relative comes home from hospital in Western Sydney: preparing the home, the first two weeks and physio at home.",
+    seoTitle: "Home Care Physio in Western Sydney After a Hospital Stay",
+    description: "Home care physio in Western Sydney after a hospital stay: preparing the home, the first two weeks, and physio at home with NDIS, Support at Home or DVA.",
     date: "2026-11-19",
     readMins: 5,
     excerpt: "The first fortnight at home after a hospital stay matters. A practical checklist for families, and how physiotherapy at home fits in.",

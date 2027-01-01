@@ -710,7 +710,7 @@ export const sydneySuburbs: SydneySuburb[] = [
     postcode: "2200",
     council: "City of Canterbury-Bankstown",
     metaDescription:
-      "Physio for Bankstown: home visits plus our nearby Yagoona clinic (Tuesdays). Older adults, NDIS, Support at Home and bulk billing for eligible patients.",
+      "NDIS and home visit physio for Bankstown, plus our nearby Yagoona clinic on Tuesdays. Older adults, Support at Home and bulk billing for eligible patients.",
     intro:
       "Physiotherapy for Bankstown residents — home visits for older adults, NDIS participants and Support at Home clients, or see us at our Yagoona clinic next door.",
     local: [

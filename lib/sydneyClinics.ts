@@ -49,10 +49,10 @@ export const sydneyClinics: SydneyClinic[] = [
     hours: [{ dayOfWeek: "Tuesday", opens: "09:00", closes: "16:30" }],
     startDate: "17 November 2026",
     h1: "Physiotherapy in Yagoona – Bulk Billing Available",
-    seoTitle: "Physio Yagoona | Bulk Billing Physiotherapy | Fletcher",
+    seoTitle: "Physio Yagoona | Bulk Billing at Yagoona Family HealthCare",
     bulkBilling: true,
     metaDescription:
-      "Physiotherapy in Yagoona for back pain, arthritis, chronic pain and rehabilitation. Bulk billing for eligible Medicare patients. Call 02 8766 2477.",
+      "Physio inside Yagoona Family HealthCare, 457 Hume Hwy, every Tuesday. Back pain, arthritis, chronic pain and rehab. Bulk billing for eligible GPCCMP patients.",
     intro:
       "Fletcher Physiotherapy Yagoona, inside Yagoona Family HealthCare on the Hume Highway — physiotherapy for back and neck pain, arthritis, persistent pain, injuries and rehabilitation. Book through the clinic's reception.",
     about: [
