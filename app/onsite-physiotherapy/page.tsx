@@ -13,7 +13,7 @@ import { site } from "@/lib/site";
 const VIDEO: string | null = "/videos/fletcher-onsite.mp4";
 const POSTER = "/videos/fletcher-onsite-poster.jpg";
 
-const title = "Onsite Physio Sydney | Workplace & Corporate Physio";
+const title = "Onsite Workplace Physiotherapy Sydney | Get a Quote";
 const description =
   "Onsite physiotherapy for Sydney workplaces: treatment, manual handling training, ergonomic assessments and early intervention at your site. Free consultation.";
 
