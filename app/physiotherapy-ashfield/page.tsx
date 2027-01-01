@@ -3,7 +3,7 @@ import SydneySuburbPage from "@/components/SydneySuburbPage";
 import { sydneySuburbs } from "@/lib/sydneySuburbs";
 
 const s = sydneySuburbs.find((x) => x.slug === "physiotherapy-ashfield")!;
-const title = "Physio Ashfield | Home Visits | Fletcher";
+const title = "Physio Ashfield | Home Visits, NDIS & Aged Care | Fletcher";
 
 export const metadata: Metadata = {
   title: { absolute: title },

@@ -116,7 +116,7 @@ export const sydneyClinics: SydneyClinic[] = [
     seoTitle: "Physio Blacktown | Bulk Billing Physiotherapy | Fletcher",
     bulkBilling: true,
     metaDescription:
-      "Physio in Blacktown at Lourdes Medical and Dental Centre, 81-83 Richmond Rd. Pain, injuries and rehab. Bulk billing for eligible GPCCMP patients. Call 02 9622 1998.",
+      "Bulk billing physio in Blacktown for eligible GPCCMP patients, inside Lourdes Medical and Dental Centre, 81-83 Richmond Rd, Fridays. Call 02 9622 1998.",
     intro:
       "Physiotherapy inside Lourdes Medical and Dental Centre on Richmond Road, Blacktown — for pain, injuries, rehabilitation, balance and falls prevention. Book through the clinic's reception.",
     about: [
